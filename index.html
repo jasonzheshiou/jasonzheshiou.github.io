@@ -39,9 +39,8 @@ html[data-ed="note"] #work .cards > a:hover { background: var(--paper) }
 html[data-ed="note"] #work .cards > a:hover h3 { color: var(--amber) }
 /* seven doors in a three-column grid: the last one runs the whole width, so no empty ruled gap is
    left beside it, and its text is held to a readable measure rather than stretched across */
-html[data-ed="note"] #work .cards > a:last-child { grid-column: 1 / -1 }
-html[data-ed="note"] #work .cards > a:last-child h3 { max-width: 46ch }
-html[data-ed="note"] #work .cards > a:last-child p { max-width: 72ch }
+/* the doors fill the grid in rows of three: no card is stretched to close a row, so the pair
+   at the end (the design and the stack) read as siblings rather than one wide banner            */
 </style>
   <style>
 /* what was governed and measured, listed rather than sold: a number, one sentence, and the two things to open */
