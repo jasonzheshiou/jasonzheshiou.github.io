@@ -59,6 +59,15 @@ server is free.
 
 [LLM_Status_Watch](https://github.com/jasonzheshiou/LLM_Status_Watch)
 
+#### Build AI around a core that does not break
+
+`THE DESIGN`
+
+A deterministic actuarial engine, with the model kept in rings around it — each ring with its own
+boundary, its own cost, and a person who presses it.
+
+[actuarial-ai-experience-study](https://github.com/jasonzheshiou/actuarial-ai-experience-study)
+
 ---
 
 ## AI governance
@@ -79,6 +88,16 @@ around it. Change the brain and the body has to change too.
 
 [Life_Insurance_Experience_Bench](https://github.com/jasonzheshiou/Life_Insurance_Experience_Bench) ·
 [Model and harness evolution](https://github.com/jasonzheshiou/Life_Insurance_Experience_Bench/blob/main/docs/MODEL_AND_HARNESS_EVOLUTION.md)
+**3 · The modular design of an actuarial AI system**
+
+A model that is allowed to do anything cannot be governed. This workbench is built in rings around a
+deterministic core: the statistics never need a model, the model speaks only when a person presses it,
+and every answer carries where it came from.
+
+[actuarial-ai-experience-study](https://github.com/jasonzheshiou/actuarial-ai-experience-study)
+
+---
+
 ## Working experience
 
 **Pacific Life Re** — Senior Data Scientist / Strategic Analytic Actuary (FIAA)
