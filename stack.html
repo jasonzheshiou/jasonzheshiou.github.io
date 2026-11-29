@@ -15,13 +15,10 @@
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,400;0,600;1,400&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 <style>
-/* ── the tuning rig: a corner panel, opened from the pill or ?tune=1 ────────────────────── */
+/* ── the tuning rig: a corner panel; ?tune=1 opens it, t hides or shows it ───────────────── */
 .tune-open{position:fixed;left:.65rem;bottom:.65rem;z-index:41;background:none;border:0;cursor:pointer;
   font:400 9.5px/1 "JetBrains Mono",monospace;letter-spacing:.16em;text-transform:uppercase;
-  color:#4f4c42;padding:.25rem .3rem}
-.tune-open:hover{color:#e2a63f}
-html[data-tune="1"] .tune-open{display:none}
-html[data-tune="1"][data-tune-off="1"] .tune-open{display:inline-block}
+  color:#4f4c42;padding:.25rem .3rem;display:none}   /* no button on the page: ?tune=1 opens, t toggles */
 .tune{position:fixed;left:.65rem;bottom:.65rem;z-index:40;width:21.5rem;max-height:76vh;overflow:auto;
   background:#141512;border:1px solid #3a3a30;border-radius:4px;padding:.6rem .7rem .7rem;
   font:400 11px/1.5 "JetBrains Mono",monospace;color:#c9c4b6;display:none}
@@ -65,13 +62,13 @@ html,body{margin:0;background:var(--paper);color:var(--ink);
   padding:.9rem 10rem .9rem clamp(1rem,4vw,2.4rem);display:flex;align-items:baseline;gap:1rem}
 .bar b{font:600 1.05rem/1 Spectral,serif;white-space:nowrap}
 .bar .tag{margin-left:auto;color:var(--amber)}
-:root{--ds:1.6; --cp:1; --run:2.2}    /* the look: big boards, the build spread over a scroll */
+:root{--ds:1.6; --cp:1; --run:1}      /* the look: big boards, the stack lands inside one screen */
 .stage{display:block}
 .scene{position:sticky;top:0;height:var(--svh,100vh);display:flex;align-items:center;justify-content:center}
 .scene svg{height:calc(min(86vh,760px) * var(--ds,1.6));width:auto;max-width:calc(96% * var(--ds,1.6));display:block;overflow:visible}
 .lyr .inner,.over .inner{transition:transform .45s cubic-bezier(.2,.8,.2,1),opacity .35s ease;
   transform-box:fill-box;transform-origin:center}
-.run{height:calc(var(--svh,100vh) * var(--run, 2.2))}   /* in the phone frame vh is the browser, not the frame */
+.run{height:calc(var(--svh,100vh) * var(--run, 1))}   /* in the phone frame vh is the browser, not the frame */
 .viewtog{position:fixed;top:.75rem;right:.85rem;z-index:20;display:flex;gap:2px;background:var(--panel);
   border:1px solid var(--hair2);padding:2px}
 .viewtog button{font:500 10px/1 "JetBrains Mono",monospace;letter-spacing:.14em;text-transform:uppercase;
@@ -100,7 +97,7 @@ html[data-view="phone"] .head .read{margin-top:1.8rem;padding-top:1.05rem}
   html[data-view="phone"] .head .read{margin-top:1.5rem;padding-top:1rem}
   html[data-view="phone"] .scene{height:86vh}
   html[data-view="phone"] .scene svg{width:auto;height:calc(78vh * var(--ds,1.6));max-width:calc(96% * var(--ds,1.6));max-height:none}
-  html[data-view="phone"] .run{height:calc(var(--svh,100vh) * var(--run, 2.2) * 0.45)}           /* the whole build in about one screen */
+  html[data-view="phone"] .run{height:calc(var(--svh,100vh) * var(--run, 1) * 0.45)}           /* the whole build in about one screen */
   .viewtog{top:.4rem;right:.4rem}
   .viewtog button{padding:.4rem .55rem;font-size:9px}
   html[data-view="phone"] .bar{padding:.7rem 6.2rem .7rem 1rem}
@@ -133,7 +130,7 @@ html[data-view="phone"] .stage{padding-top:2.5rem}
 html[data-view="phone"] .doc{width:auto;height:auto;overflow:visible;border:0;border-radius:0;
   box-shadow:none}
 html[data-view="phone"] .scene{position:sticky;top:3.4rem;height:86vh}
-html[data-ed="note"] .run{height:calc(var(--svh,100vh) * var(--run, 2.2))}
+html[data-ed="note"] .run{height:calc(var(--svh,100vh) * var(--run, 1))}
 html[data-ed="note"] .close{max-width:min(66ch,92vw);margin:0 auto;padding:2.4rem clamp(1.2rem,5vw,4rem)
  ;border-top:1px solid var(--hair);color:var(--soft);font:400 15px/1.7 Spectral,Georgia,serif}
 html[data-ed="note"] .close a{color:var(--amber);text-decoration:none;border-bottom:1px solid #4d3f22}
@@ -197,7 +194,7 @@ window.VP = (function(){
 const svg = document.querySelector('svg'), stage = document.querySelector('.stage');
 const pileG = document.getElementById('pile');
 const boards = [...svg.querySelectorAll('.lyr')].sort((a, b) => a.dataset.i - b.dataset.i);
-const D = { start: 0.30, len: 0.8, ease: 0.6, hang: 0.3, gap: 18, fall: 40 };
+const D = { start: 0.60, len: 1.0, ease: 0.6, hang: 0.28, gap: 3, fall: 40 };
 const CFG = () => Object.assign(D, window.TUNE || {});          // the rig, when present
 const VIEW_DESK = "-660 -1085 1400 1523", VIEW_PHONE = "-240 -1085 830 1523";
 function paint(){
@@ -261,8 +258,8 @@ VP.onScroll(paint); paint();
 
 <script>
 (function () {
-  var K = [["ds", "drawing size", 0.4, 1.6, 0.05, 1.6, "x"], ["cp", "column text", 0.6, 2.0, 0.05, 1.0, "x"], ["run", "scroll runway", 1.0, 6.0, 0.1, 2.2, "screens"], ["start", "build starts early", 0.0, 1.0, 0.05, 0.3, "screens"], ["len", "build length", 0.2, 1.0, 0.05, 0.8, "of runway"], ["ease", "build easing", 0.2, 1.6, 0.05, 0.6, "curve"], ["hang", "hang height", 0.0, 0.8, 0.02, 0.3, "of stack"], ["gap", "waiting gap", 0, 60, 1, 18, "px"], ["fall", "drop distance", 0, 140, 2, 40, "px"]];                       // [key, label, min, max, step, default, unit]
-  var KEY = "layers-tune5";
+  var K = [["ds", "drawing size", 0.4, 1.6, 0.05, 1.6, "x"], ["cp", "column text", 0.6, 2.0, 0.05, 1.0, "x"], ["run", "scroll runway", 1.0, 6.0, 0.1, 1.0, "screens"], ["start", "build starts early", 0.0, 1.0, 0.05, 0.6, "screens"], ["len", "build length", 0.2, 1.0, 0.05, 1.0, "of runway"], ["ease", "build easing", 0.2, 1.6, 0.05, 0.6, "curve"], ["hang", "hang height", 0.0, 0.8, 0.02, 0.28, "of stack"], ["gap", "waiting gap", 0, 60, 1, 3, "px"], ["fall", "drop distance", 0, 140, 2, 40, "px"]];                       // [key, label, min, max, step, default, unit]
+  var KEY = "layers-tune6";
   var root = document.documentElement;
   var box = document.getElementById("tune"), read = document.getElementById("t-read");
   var pill = document.getElementById("tune-open");
