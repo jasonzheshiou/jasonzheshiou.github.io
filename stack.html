@@ -15,16 +15,23 @@
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,400;0,600;1,400&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 <style>
-/* ── the tuning rig: a corner panel, only on ?tune=1 ─────────────────────────────────── */
-.tune{position:fixed;left:.7rem;bottom:.7rem;z-index:40;width:21.5rem;max-height:74vh;overflow:auto;
+/* ── the tuning rig: a corner panel, opened from the pill or ?tune=1 ────────────────────── */
+.tune-open{position:fixed;left:.65rem;bottom:.65rem;z-index:41;background:none;border:0;cursor:pointer;
+  font:400 9.5px/1 "JetBrains Mono",monospace;letter-spacing:.16em;text-transform:uppercase;
+  color:#4f4c42;padding:.25rem .3rem}
+.tune-open:hover{color:#e2a63f}
+html[data-tune="1"] .tune-open{display:none}
+html[data-tune="1"][data-tune-off="1"] .tune-open{display:inline-block}
+.tune{position:fixed;left:.65rem;bottom:.65rem;z-index:40;width:21.5rem;max-height:76vh;overflow:auto;
   background:#141512;border:1px solid #3a3a30;border-radius:4px;padding:.6rem .7rem .7rem;
   font:400 11px/1.5 "JetBrains Mono",monospace;color:#c9c4b6;display:none}
 html[data-tune="1"] .tune{display:block}
+html[data-tune="1"] .tune[hidden]{display:none}
 .tune .th{display:flex;justify-content:space-between;align-items:center;color:#e2a63f;
   letter-spacing:.14em;text-transform:uppercase;font-size:9.5px;margin-bottom:.5rem}
 .tune .th button{background:none;border:1px solid #3a3a30;color:#8d8878;font:inherit;cursor:pointer;
   border-radius:3px;padding:.1rem .4rem}
-.tune label{display:grid;grid-template-columns:8.4rem 1fr 4.2rem;gap:.45rem;align-items:center;
+.tune label{display:grid;grid-template-columns:8.4rem 1fr 5rem;gap:.45rem;align-items:center;
   margin:.16rem 0}
 .tune label b{text-align:right;color:#e2a63f;font-weight:500}
 .tune input[type=range]{width:100%;accent-color:#e2a63f;height:14px}
@@ -35,9 +42,6 @@ html[data-tune="1"] .tune{display:block}
 .tune .btns button{flex:1;background:#1c1d18;border:1px solid #3a3a30;color:#ded9cd;font:inherit;
   padding:.3rem .2rem;border-radius:3px;cursor:pointer}
 .tune .btns button:hover{border-color:#e2a63f;color:#e2a63f}
-.tune .flag{position:fixed;left:.7rem;bottom:.7rem;z-index:40;font:400 9.5px/1 "JetBrains Mono",monospace;
-  letter-spacing:.14em;text-transform:uppercase;color:#5d5a4d;display:none}
-html[data-tune="1"] .tune[hidden] ~ .flag{display:block}
 
 
 *{box-sizing:border-box}
@@ -96,7 +100,7 @@ html[data-view="phone"] .head .read{margin-top:1.8rem;padding-top:1.05rem}
   html[data-view="phone"] .head .read{margin-top:1.5rem;padding-top:1rem}
   html[data-view="phone"] .scene{height:86vh}
   html[data-view="phone"] .scene svg{width:auto;height:calc(78vh * var(--ds,1.6));max-width:calc(96% * var(--ds,1.6));max-height:none}
-  html[data-view="phone"] .run{height:94vh}           /* the whole build in about one screen */
+  html[data-view="phone"] .run{height:calc(var(--svh,100vh) * var(--run, 2.2) * 0.45)}           /* the whole build in about one screen */
   .viewtog{top:.4rem;right:.4rem}
   .viewtog button{padding:.4rem .55rem;font-size:9px}
   html[data-view="phone"] .bar{padding:.7rem 6.2rem .7rem 1rem}
@@ -228,11 +232,13 @@ function paint(){
     if (ov) { ov.style.transform = ty; ov.style.opacity = op; }  // name and copy ride with the board
   });
 }
+window.paintBoard = paint;                       // the tuning rig repaints through this
 VP.onScroll(paint); paint();
 </script>
 
 
-<div class="tune" id="tune">
+<button class="tune-open" id="tune-open" title="open the tuning rig (t)">tune</button>
+<div class="tune" id="tune" hidden>
   <div class="th"><span>tuning rig</span><button id="t-hide">hide (t)</button></div>
   <label data-k="ds"><span>drawing size</span><input type="range" min="0.4" max="1.6" step="0.05"><b></b></label>
   <label data-k="cp"><span>column text</span><input type="range" min="0.6" max="2.0" step="0.05"><b></b></label>
@@ -244,122 +250,141 @@ VP.onScroll(paint); paint();
   <label data-k="gap"><span>waiting gap</span><input type="range" min="0" max="60" step="1"><b></b></label>
   <label data-k="fall"><span>drop distance</span><input type="range" min="0" max="140" step="2"><b></b></label>
   <label class="ck"><input type="checkbox" id="t-frame"> show frame bounds</label>
-  <pre id="t-read">…</pre>
-  <div class="btns"><button id="t-copy">copy numbers</button><button id="t-reset">reset</button></div>
+  <pre id="t-read">press a slider to start</pre>
+  <div class="btns">
+    <button id="t-fit" title="make the whole drawing fit this screen">fit</button>
+    <button id="t-copy">copy</button>
+    <button id="t-reset">reset</button>
+  </div>
 </div>
-<div class="flag">tuning on — press t to show</div>
 
 
 <script>
 (function () {
   var K = [["ds", "drawing size", 0.4, 1.6, 0.05, 1.6, "x"], ["cp", "column text", 0.6, 2.0, 0.05, 1.0, "x"], ["run", "scroll runway", 1.0, 6.0, 0.1, 2.2, "screens"], ["start", "build starts early", 0.0, 1.0, 0.05, 0.3, "screens"], ["len", "build length", 0.2, 1.0, 0.05, 0.8, "of runway"], ["ease", "build easing", 0.2, 1.6, 0.05, 0.6, "curve"], ["hang", "hang height", 0.0, 0.8, 0.02, 0.3, "of stack"], ["gap", "waiting gap", 0, 60, 1, 18, "px"], ["fall", "drop distance", 0, 140, 2, 40, "px"]];                       // [key, label, min, max, step, default, unit]
-  var q = new URLSearchParams(location.search), h = new URLSearchParams(location.hash.slice(1));
-  var store = {};
-  try { store = JSON.parse(localStorage.getItem("layers-tune4") || "{}"); } catch (e) {}
-  // only an explicit ?tune=1 turns the rig on: an old #tune=... link or a remembered panel
-  // must never decide how the published page looks
-  var wanted = q.get("tune") === "1";
-  if (!wanted) return;
-  var root = document.documentElement, cfg = root.TUNE = {};
-  root.dataset.tune = "1";
-  K.forEach(function (k) {
-    var v = parseFloat(h.get(k[0]));
-    if (isNaN(v)) v = parseFloat(store[k[0]]);
-    cfg[k[0]] = isNaN(v) ? k[5] : v;
-  });
-
+  var KEY = "layers-tune5";
+  var root = document.documentElement;
   var box = document.getElementById("tune"), read = document.getElementById("t-read");
-  K.forEach(function (k) {
-    var row = document.querySelector('#tune [data-k="' + k[0] + '"]');
-    var inp = row.querySelector("input"), out = row.querySelector("b");
-    function show() { inp.value = cfg[k[0]]; out.textContent = (+cfg[k[0]]).toFixed(2) + " " + k[6]; }
-    inp.addEventListener("input", function () { cfg[k[0]] = parseFloat(inp.value); show(); save(); tick(); });
-    show();
-  });
-  function save() {
-    var o = { show: "1" };
-    K.forEach(function (k) { o[k[0]] = cfg[k[0]]; });
-    try { localStorage.setItem("layers-tune4", JSON.stringify(o)); } catch (e) {}
-    var hash = "tune=1&" + K.map(function (k) { return k[0] + "=" + (+cfg[k[0]]).toFixed(2); }).join("&");
-    history.replaceState(null, "", location.pathname + location.search + "#" + hash);
-    apply();
+  var pill = document.getElementById("tune-open");
+  var cfg = {}, started = false;
+
+  function stored() { try { return JSON.parse(localStorage.getItem(KEY) || "{}"); } catch (e) { return {}; } }
+  function keep() {
+    var o = {}; K.forEach(function (k) { o[k[0]] = cfg[k[0]]; });
+    try { localStorage.setItem(KEY, JSON.stringify(o)); } catch (e) {}
+    history.replaceState(null, "", location.pathname + location.search + "#" + K.map(function (k) {
+      return k[0] + "=" + (+cfg[k[0]]).toFixed(2); }).join("&"));
   }
   function apply() {
-    root.style.setProperty("--ds", cfg.ds);
+    root.style.setProperty("--ds", cfg.ds);          // size and column text: css
     root.style.setProperty("--cp", cfg.cp);
     root.style.setProperty("--run", cfg.run);
+    window.TUNE = cfg;                               // the motion: the drawing reads this
+    if (window.paintBoard) window.paintBoard();      // and repaint now, not on the next scroll
   }
-  apply();
+  function shown(on) { box.hidden = !on; if (on) delete root.dataset.tuneOff; else root.dataset.tuneOff = "1"; }
+  function field(k) { return document.querySelector('#tune [data-k="' + k[0] + '"]'); }
+  function show(k) {
+    var row = field(k), v = +cfg[k[0]];
+    row.querySelector("input").value = v;
+    row.querySelector("b").textContent = v.toFixed(2) + " " + k[6];
+  }
 
-  document.getElementById("t-hide").onclick = function () { box.hidden = true; };
-  document.getElementById("t-reset").onclick = function () {
-    localStorage.removeItem("layers-tune4");
-    history.replaceState(null, "", location.pathname + "?tune=1");
-    location.reload();
-  };
-  var copy = document.getElementById("t-copy");
-  copy.onclick = function () {
-    var text = "settings: " + K.map(function (k) { return k[0] + " " + (+cfg[k[0]]).toFixed(2); }).join(", ")
-             + "\n" + read.textContent;
-    if (navigator.clipboard) navigator.clipboard.writeText(text);
-    else { var t = document.createElement("textarea"); t.value = text; document.body.appendChild(t);
-           t.select(); document.execCommand("copy"); t.remove(); }
-    copy.textContent = "copied"; setTimeout(function () { copy.textContent = "copy numbers"; }, 1400);
-  };
-  addEventListener("keydown", function (e) {
-    if (e.key === "t" && !/input|textarea/i.test((e.target.tagName || ""))) box.hidden = !box.hidden;
-  });
+  function init() {
+    if (started) return;
+    started = true;
+    var s = stored();
+    K.forEach(function (k) { var v = parseFloat(s[k[0]]); cfg[k[0]] = isNaN(v) ? k[5] : v; show(k); });
+    K.forEach(function (k) {
+      field(k).querySelector("input").addEventListener("input", function (e) {
+        cfg[k[0]] = parseFloat(e.target.value); show(k); keep(); apply(); tick();
+      });
+    });
+    document.getElementById("t-hide").onclick = function () { shown(false); };
+    document.getElementById("t-fit").onclick = function () {
+      var svg = document.querySelector(".scene svg"); if (!svg) return;
+      var k = K[0], need = cfg.ds * (innerHeight * 0.94) / svg.getBoundingClientRect().height;
+      cfg.ds = Math.min(+k[3], Math.max(+k[2], need)); show(k); keep(); apply(); tick();
+    };
+    var copy = document.getElementById("t-copy");
+    copy.onclick = function () {
+      var text = "settings: " + K.map(function (k) { return k[0] + " " + (+cfg[k[0]]).toFixed(2); }).join(", ")
+               + "\n" + read.textContent;
+      var done = function () { copy.textContent = "copied"; setTimeout(function () { copy.textContent = "copy"; }, 1300); };
+      if (navigator.clipboard) navigator.clipboard.writeText(text).then(done, function () { legacy(); });
+      else legacy();
+      function legacy() { var t = document.createElement("textarea"); t.value = text;
+        document.body.appendChild(t); t.select(); document.execCommand("copy"); t.remove(); done(); }
+    };
+    document.getElementById("t-reset").onclick = function () {
+      try { localStorage.removeItem(KEY); } catch (e) {}
+      K.forEach(function (k) { cfg[k[0]] = k[5]; show(k); });
+      keep(); apply(); tick();
+    };
+    addEventListener("keydown", function (e) {
+      if (e.key === "t" && !/input|textarea/i.test(e.target.tagName || "")) {
+        shown(box.hidden); tick();
+      }
+    });
+    root.dataset.tune = "1";                             // this is what makes the panel show
+    shown(true);
+    apply(); tick();
+  }
+  if (pill) pill.onclick = function () { if (started) shown(true); else init(); };
 
   var frame = document.getElementById("t-frame");
   var bounds = document.createElementNS("http://www.w3.org/2000/svg", "rect");
   bounds.setAttribute("fill", "none"); bounds.setAttribute("stroke", "#e2a63f");
   bounds.setAttribute("stroke-dasharray", "6 6"); bounds.setAttribute("stroke-width", "2");
   bounds.style.display = "none";
-  var headline = document.createElement("div");
-  headline.style.cssText = "position:fixed;left:0;right:0;height:0;border-top:1px dashed #d05f5f;display:none;z-index:39";
-  document.body.appendChild(headline);
+  var hline = document.createElement("div");
+  hline.style.cssText = "position:fixed;left:0;right:0;height:0;border-top:1px dashed #d05f5f;display:none;z-index:39";
+  document.body.appendChild(hline);
+  frame.addEventListener("change", tick);
 
   function metrics() {
     var svg = document.querySelector(".scene svg"), st = document.querySelector(".stage");
     var head = document.querySelector(".head"), scene = document.querySelector(".scene");
     if (!svg || !st) return "";
-    var pxu = svg.getScreenCTM().a;                          // user units to screen px, right now
-    var sb = svg.getBoundingClientRect(), stb = st.getBoundingClientRect();
-    var hb = head.getBoundingClientRect();
-    var boards = [...svg.querySelectorAll(".lyr")];
+    var pxu = svg.getScreenCTM().a, sb = svg.getBoundingClientRect();
+    var hb = head.getBoundingClientRect(), stb = st.getBoundingClientRect();
+    var boards = [].slice.call(svg.querySelectorAll(".lyr"));
     var tops = boards.map(function (g) { return g.getBoundingClientRect().top; });
-    var copy = svg.querySelector(".over .nt text");
-    var code = svg.querySelector(".over text");
+    var code = svg.querySelector(".over text"), cpy = svg.querySelector(".over .nt text")
+            || svg.querySelector(".nt.p-r text");
     var build = window.BUILD || {};
     var above = tops.filter(function (t) { return t < sb.top - 1; }).length;
-    var slice = hb.bottom > Math.min.apply(null, tops) && hb.bottom > 0;
+    var cut = hb.bottom > Math.min.apply(null, tops) && hb.bottom > 0;
+    var off = Math.max(0, Math.round((sb.height - innerHeight) / 2));
     if (frame.checked) {
       var vb = svg.viewBox.baseVal;
       bounds.setAttribute("x", vb.x); bounds.setAttribute("y", vb.y);
       bounds.setAttribute("width", vb.width); bounds.setAttribute("height", vb.height);
-      bounds.style.display = "";
-      svg.appendChild(bounds);
-      headline.style.display = ""; headline.style.top = Math.max(0, hb.bottom) + "px";
-    } else { bounds.style.display = "none"; headline.style.display = "none"; }
-    var L = [];
-    L.push("screen   " + innerWidth + "x" + innerHeight + "  @" + (devicePixelRatio || 1) + "x");
-    L.push("drawing  " + Math.round(sb.width) + "x" + Math.round(sb.height) + " px");
-    L.push("face code " + (+code.getAttribute("font-size") * pxu).toFixed(1) + " px   column text "
-         + (parseFloat(getComputedStyle(copy).fontSize) * pxu).toFixed(1) + " px");
-    L.push("intro bottom " + Math.round(hb.bottom) + " -> drawing top " + Math.round(sb.top)
-         + "   gap " + (Math.round(sb.top) - Math.round(hb.bottom)) + (slice ? "  CUT" : ""));
-    L.push("runway   " + Math.round(stb.height) + " px  (" + (stb.height / innerHeight).toFixed(2)
-         + " screens)   scene " + Math.round(scene.getBoundingClientRect().height));
-    L.push("progress " + Math.round((build.p || 0) * 100) + "%   boards " + (build.placed || 0)
-         + "/" + (build.total || 7) + "   above frame " + above);
-    L.push("settings   " + location.hash.replace(/^#/, ""));
-    return L.join("\n");
+      bounds.style.display = ""; svg.appendChild(bounds);
+      hline.style.display = ""; hline.style.top = Math.max(0, hb.bottom) + "px";
+    } else { bounds.style.display = "none"; hline.style.display = "none"; }
+    return [
+      "screen   " + innerWidth + "x" + innerHeight + "  @" + (devicePixelRatio || 1) + "x",
+      "drawing  " + Math.round(sb.width) + "x" + Math.round(sb.height) + " px" +
+        (off ? "   " + off + " px off top and bottom" : "   whole drawing on screen"),
+      "face code " + (+code.getAttribute("font-size") * pxu).toFixed(1) + " px   column text " +
+        (parseFloat(getComputedStyle(cpy).fontSize) * pxu).toFixed(1) + " px",
+      "intro bottom " + Math.round(hb.bottom) + " -> drawing top " + Math.round(sb.top) +
+        "   gap " + (Math.round(sb.top) - Math.round(hb.bottom)) + (cut ? "   CUT by intro" : ""),
+      "runway   " + Math.round(stb.height) + " px  (" + (stb.height / innerHeight).toFixed(2) +
+        " screens)   scene " + Math.round(scene.getBoundingClientRect().height),
+      "progress " + Math.round((build.p || 0) * 100) + "%   boards " + (build.placed || 0) + "/" +
+        (build.total || 7) + "   above frame " + above,
+      "settings   " + K.map(function (k) { return k[0] + " " + (+cfg[k[0]]).toFixed(2); }).join(", ")
+    ].join("\n");
   }
-  function tick() { if (!box.hidden) read.textContent = metrics(); }
+  function tick() { if (started && !box.hidden) read.textContent = metrics(); }
   addEventListener("scroll", tick, { passive: true });
   addEventListener("resize", tick);
-  frame.addEventListener("change", tick);
-  tick();
+
+  K.forEach(function (k) { cfg[k[0]] = k[5]; });
+  window.TUNE = cfg;                                     // defaults, even before the panel opens
+  if (new URLSearchParams(location.search).get("tune") === "1") init();
 })();
 </script>
 <p class="close">The arithmetic behind these boards is in <a href="/research/underwriting-output-variance.html">the variance study</a>, and the whole system is on <a href="https://github.com/jasonzheshiou/actuarial-ai-experience-study">GitHub</a>.</p><footer class="nfoot">
