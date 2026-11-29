@@ -79,12 +79,18 @@ html[data-view="phone"] .tag{font-size:9px;letter-spacing:.1em;text-align:right}
 @media (prefers-reduced-motion: reduce){.lyr .inner{transition:none}}
 
 /* published: the site header is fixed, so clear it and stop the sticky scene sliding under it */
-html[data-ed="note"] .head{padding-top:6.2rem}
+/* the introduction sits in its own band: wider reading, amber headline, and it never leans on
+   the boards, because the stage — not the head — carries the space above the drawing            */
+html[data-ed="note"] .head{padding-top:6.2rem;padding-bottom:0}
+html[data-ed="note"] .head>*{max-width:min(78ch,90vw)}
+html[data-ed="note"] .head h1{color:var(--amber)}
+html[data-ed="note"] .stage{padding-top:clamp(4rem,9vh,7rem)}
 html[data-ed="note"] .scene{top:3.4rem}
 html[data-ed="note"] .viewtog{display:none}
 html[data-ed="note"] .head .read{margin-bottom:0}
 html[data-ed="note"] .stage{border-bottom:1px solid var(--hair)}
-html[data-view="phone"] .head{padding-top:4.8rem}
+html[data-view="phone"] .head{padding-top:4.8rem;padding-bottom:0}
+html[data-view="phone"] .stage{padding-top:2.5rem}
 html[data-view="phone"] .doc{width:auto;height:auto;overflow:visible;border:0;border-radius:0;
   box-shadow:none}
 html[data-view="phone"] .scene{position:sticky;top:3.4rem;height:86vh}
@@ -185,7 +191,7 @@ function paint(){
 VP.onScroll(paint); paint();
 </script>
 
-<p class="close">This is the same system as <a href="/continuum.html">the design, as seven layers</a>, drawn as boards instead of described. The arithmetic behind it is in <a href="/research/underwriting-output-variance.html">the variance study</a>, and the whole thing is on <a href="https://github.com/jasonzheshiou/actuarial-ai-experience-study">GitHub</a>.</p><footer class="nfoot">
+<p class="close">The arithmetic behind these boards is in <a href="/research/underwriting-output-variance.html">the variance study</a>, and the whole system is on <a href="https://github.com/jasonzheshiou/actuarial-ai-experience-study">GitHub</a>.</p><footer class="nfoot">
   <div class="shell">
     <div class="grid">
       <div>
