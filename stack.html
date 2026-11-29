@@ -255,8 +255,10 @@ VP.onScroll(paint); paint();
   var K = [["ds", "drawing size", 0.4, 1.6, 0.05, 1.6, "x"], ["cp", "column text", 0.6, 2.0, 0.05, 1.0, "x"], ["run", "scroll runway", 1.0, 6.0, 0.1, 2.2, "screens"], ["start", "build starts early", 0.0, 1.0, 0.05, 0.3, "screens"], ["len", "build length", 0.2, 1.0, 0.05, 0.8, "of runway"], ["ease", "build easing", 0.2, 1.6, 0.05, 0.6, "curve"], ["hang", "hang height", 0.0, 0.8, 0.02, 0.3, "of stack"], ["gap", "waiting gap", 0, 60, 1, 18, "px"], ["fall", "drop distance", 0, 140, 2, 40, "px"]];                       // [key, label, min, max, step, default, unit]
   var q = new URLSearchParams(location.search), h = new URLSearchParams(location.hash.slice(1));
   var store = {};
-  try { store = JSON.parse(localStorage.getItem("layers-tune3") || "{}"); } catch (e) {}
-  var wanted = q.get("tune") === "1" || h.get("tune") === "1" || store.show === "1";
+  try { store = JSON.parse(localStorage.getItem("layers-tune4") || "{}"); } catch (e) {}
+  // only an explicit ?tune=1 turns the rig on: an old #tune=... link or a remembered panel
+  // must never decide how the published page looks
+  var wanted = q.get("tune") === "1";
   if (!wanted) return;
   var root = document.documentElement, cfg = root.TUNE = {};
   root.dataset.tune = "1";
@@ -277,7 +279,7 @@ VP.onScroll(paint); paint();
   function save() {
     var o = { show: "1" };
     K.forEach(function (k) { o[k[0]] = cfg[k[0]]; });
-    try { localStorage.setItem("layers-tune3", JSON.stringify(o)); } catch (e) {}
+    try { localStorage.setItem("layers-tune4", JSON.stringify(o)); } catch (e) {}
     var hash = "tune=1&" + K.map(function (k) { return k[0] + "=" + (+cfg[k[0]]).toFixed(2); }).join("&");
     history.replaceState(null, "", location.pathname + location.search + "#" + hash);
     apply();
@@ -291,7 +293,7 @@ VP.onScroll(paint); paint();
 
   document.getElementById("t-hide").onclick = function () { box.hidden = true; };
   document.getElementById("t-reset").onclick = function () {
-    localStorage.removeItem("layers-tune3");
+    localStorage.removeItem("layers-tune4");
     history.replaceState(null, "", location.pathname + "?tune=1");
     location.reload();
   };
