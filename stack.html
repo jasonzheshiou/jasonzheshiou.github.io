@@ -61,12 +61,13 @@ html,body{margin:0;background:var(--paper);color:var(--ink);
   padding:.9rem 10rem .9rem clamp(1rem,4vw,2.4rem);display:flex;align-items:baseline;gap:1rem}
 .bar b{font:600 1.05rem/1 Spectral,serif;white-space:nowrap}
 .bar .tag{margin-left:auto;color:var(--amber)}
+:root{--ds:1.6; --cp:1; --run:1}      /* the look: big boards, one screen of scroll */
 .stage{display:block}
 .scene{position:sticky;top:0;height:var(--svh,100vh);display:flex;align-items:center;justify-content:center}
-.scene svg{height:calc(min(86vh,760px) * var(--ds,1));width:auto;max-width:calc(96% * var(--ds,1));display:block;overflow:visible}
+.scene svg{height:calc(min(86vh,760px) * var(--ds,1.6));width:auto;max-width:calc(96% * var(--ds,1.6));display:block;overflow:visible}
 .lyr .inner,.over .inner{transition:transform .45s cubic-bezier(.2,.8,.2,1),opacity .35s ease;
   transform-box:fill-box;transform-origin:center}
-.run{height:calc(var(--svh,100vh) * var(--run, 2.2))}   /* in the phone frame vh is the browser, not the frame */
+.run{height:calc(var(--svh,100vh) * var(--run, 1))}   /* in the phone frame vh is the browser, not the frame */
 .viewtog{position:fixed;top:.75rem;right:.85rem;z-index:20;display:flex;gap:2px;background:var(--panel);
   border:1px solid var(--hair2);padding:2px}
 .viewtog button{font:500 10px/1 "JetBrains Mono",monospace;letter-spacing:.14em;text-transform:uppercase;
@@ -80,7 +81,7 @@ html[data-view="phone"] .nt.p-r text{font-size:calc(34px * var(--cp,1))}
 .nt.p-r{display:none}
 html[data-view="phone"] .nt.d-l,html[data-view="phone"] .nt.d-r{display:none}
 html[data-view="phone"] .nt.p-r{display:inline}
-html[data-view="phone"] .scene svg{width:calc(94% * var(--ds,1));height:auto;max-height:calc(min(56vh,560px) * var(--ds,1))}
+html[data-view="phone"] .scene svg{width:calc(94% * var(--ds,1.6));height:auto;max-height:calc(min(56vh,560px) * var(--ds,1.6))}
 html[data-view="phone"] .head{padding:1.7rem 1.15rem 5.5rem}
 html[data-view="phone"] .head h1{font-size:2rem}
 html[data-view="phone"] .head .lede{font-size:1.06rem;margin-top:1rem}
@@ -94,7 +95,7 @@ html[data-view="phone"] .head .read{margin-top:1.8rem;padding-top:1.05rem}
   html[data-view="phone"] .head{padding:3.2rem 1.1rem 2.2rem}
   html[data-view="phone"] .head .read{margin-top:1.5rem;padding-top:1rem}
   html[data-view="phone"] .scene{height:86vh}
-  html[data-view="phone"] .scene svg{width:auto;height:calc(78vh * var(--ds,1));max-width:calc(96% * var(--ds,1));max-height:none}
+  html[data-view="phone"] .scene svg{width:auto;height:calc(78vh * var(--ds,1.6));max-width:calc(96% * var(--ds,1.6));max-height:none}
   html[data-view="phone"] .run{height:94vh}           /* the whole build in about one screen */
   .viewtog{top:.4rem;right:.4rem}
   .viewtog button{padding:.4rem .55rem;font-size:9px}
@@ -115,9 +116,9 @@ html[data-ed="note"] .stage{padding-top:clamp(4rem,9vh,7rem)}
 html[data-ed="note"] .scene{top:3.4rem}
 /* note.css sizes every svg on a note page by width; this page needs the drawing sized by height,
    so the selector has to out-rank it or the board fills the whole page width                    */
-html[data-ed="note"] body .scene svg{height:calc(min(86vh,760px) * var(--ds,1));width:auto;max-width:calc(96% * var(--ds,1))}
-html[data-ed="note"][data-view="phone"] body .scene svg{width:calc(94% * var(--ds,1));
-  height:auto;max-height:calc(min(56vh,560px) * var(--ds,1))}
+html[data-ed="note"] body .scene svg{height:calc(min(86vh,760px) * var(--ds,1.6));width:auto;max-width:calc(96% * var(--ds,1.6))}
+html[data-ed="note"][data-view="phone"] body .scene svg{width:calc(94% * var(--ds,1.6));
+  height:auto;max-height:calc(min(56vh,560px) * var(--ds,1.6))}
 @media (max-width:560px){html[data-ed="note"][data-view="phone"] body .scene svg{width:auto;
   height:78vh;max-width:96%;max-height:none}}
 html[data-ed="note"] .viewtog{display:none}
@@ -128,7 +129,7 @@ html[data-view="phone"] .stage{padding-top:2.5rem}
 html[data-view="phone"] .doc{width:auto;height:auto;overflow:visible;border:0;border-radius:0;
   box-shadow:none}
 html[data-view="phone"] .scene{position:sticky;top:3.4rem;height:86vh}
-html[data-ed="note"] .run{height:calc(var(--svh,100vh) * var(--run, 2.2))}
+html[data-ed="note"] .run{height:calc(var(--svh,100vh) * var(--run, 1))}
 html[data-ed="note"] .close{max-width:min(66ch,92vw);margin:0 auto;padding:2.4rem clamp(1.2rem,5vw,4rem)
  ;border-top:1px solid var(--hair);color:var(--soft);font:400 15px/1.7 Spectral,Georgia,serif}
 html[data-ed="note"] .close a{color:var(--amber);text-decoration:none;border-bottom:1px solid #4d3f22}
@@ -191,7 +192,7 @@ window.VP = (function(){
 const svg = document.querySelector('svg'), stage = document.querySelector('.stage');
 const pileG = document.getElementById('pile');
 const boards = [...svg.querySelectorAll('.lyr')].sort((a, b) => a.dataset.i - b.dataset.i);
-const D = { start: 0.30, len: 0.8, ease: 0.6, hang: 0.3, gap: 18, fall: 40 };
+const D = { start: 0, len: 0.2, ease: 0.6, hang: 0, gap: 0, fall: 0 };
 const CFG = () => Object.assign(D, window.TUNE || {});          // the rig, when present
 const VIEW_DESK = "-660 -1085 1400 1523", VIEW_PHONE = "-240 -1085 830 1523";
 function paint(){
@@ -250,10 +251,10 @@ VP.onScroll(paint); paint();
 
 <script>
 (function () {
-  var K = [["ds", "drawing size", 0.4, 1.6, 0.05, 1.0, "x"], ["cp", "column text", 0.6, 2.0, 0.05, 1.0, "x"], ["run", "scroll runway", 1.0, 6.0, 0.1, 2.2, "screens"], ["start", "build starts early", 0.0, 1.0, 0.05, 0.3, "screens"], ["len", "build length", 0.2, 1.0, 0.05, 0.8, "of runway"], ["ease", "build easing", 0.2, 1.6, 0.05, 0.6, "curve"], ["hang", "hang height", 0.0, 0.8, 0.02, 0.3, "of stack"], ["gap", "waiting gap", 0, 60, 1, 18, "px"], ["fall", "drop distance", 0, 140, 2, 40, "px"]];                       // [key, label, min, max, step, default, unit]
+  var K = [["ds", "drawing size", 0.4, 1.6, 0.05, 1.6, "x"], ["cp", "column text", 0.6, 2.0, 0.05, 1.0, "x"], ["run", "scroll runway", 1.0, 6.0, 0.1, 1.0, "screens"], ["start", "build starts early", 0.0, 1.0, 0.05, 0.0, "screens"], ["len", "build length", 0.2, 1.0, 0.05, 0.2, "of runway"], ["ease", "build easing", 0.2, 1.6, 0.05, 0.6, "curve"], ["hang", "hang height", 0.0, 0.8, 0.02, 0.0, "of stack"], ["gap", "waiting gap", 0, 60, 1, 0, "px"], ["fall", "drop distance", 0, 140, 2, 0, "px"]];                       // [key, label, min, max, step, default, unit]
   var q = new URLSearchParams(location.search), h = new URLSearchParams(location.hash.slice(1));
   var store = {};
-  try { store = JSON.parse(localStorage.getItem("layers-tune") || "{}"); } catch (e) {}
+  try { store = JSON.parse(localStorage.getItem("layers-tune2") || "{}"); } catch (e) {}
   var wanted = q.get("tune") === "1" || h.get("tune") === "1" || store.show === "1";
   if (!wanted) return;
   var root = document.documentElement, cfg = root.TUNE = {};
@@ -275,7 +276,7 @@ VP.onScroll(paint); paint();
   function save() {
     var o = { show: "1" };
     K.forEach(function (k) { o[k[0]] = cfg[k[0]]; });
-    try { localStorage.setItem("layers-tune", JSON.stringify(o)); } catch (e) {}
+    try { localStorage.setItem("layers-tune2", JSON.stringify(o)); } catch (e) {}
     var hash = "tune=1&" + K.map(function (k) { return k[0] + "=" + (+cfg[k[0]]).toFixed(2); }).join("&");
     history.replaceState(null, "", location.pathname + location.search + "#" + hash);
     apply();
@@ -289,7 +290,7 @@ VP.onScroll(paint); paint();
 
   document.getElementById("t-hide").onclick = function () { box.hidden = true; };
   document.getElementById("t-reset").onclick = function () {
-    localStorage.removeItem("layers-tune");
+    localStorage.removeItem("layers-tune2");
     history.replaceState(null, "", location.pathname + "?tune=1");
     location.reload();
   };
