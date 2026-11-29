@@ -38,7 +38,7 @@ html,body{margin:0;background:var(--paper);color:var(--ink);
 .bar .tag{margin-left:auto;color:var(--amber)}
 .stage{display:block}
 .scene{position:sticky;top:0;height:var(--svh,100vh);display:flex;align-items:center;justify-content:center}
-.scene svg{height:min(86vh,760px);width:auto;max-width:96%;display:block;overflow:visible}
+.scene svg{height:min(43vh,380px);width:auto;max-width:48%;display:block;overflow:visible}
 .lyr .inner,.over .inner{transition:transform .45s cubic-bezier(.2,.8,.2,1),opacity .35s ease;
   transform-box:fill-box;transform-origin:center}
 .run{height:calc(var(--svh,100vh) * 2.2)}   /* in the phone frame vh is the browser, not the frame */
@@ -53,7 +53,7 @@ html[data-view="phone"] .doc{width:390px;height:844px;overflow:auto;border:1px s
 .nt.p-r{display:none}
 html[data-view="phone"] .nt.d-l,html[data-view="phone"] .nt.d-r{display:none}
 html[data-view="phone"] .nt.p-r{display:inline}
-html[data-view="phone"] .scene svg{width:94%;height:auto;max-height:min(56vh,560px)}
+html[data-view="phone"] .scene svg{width:47%;height:auto;max-height:min(28vh,280px)}
 html[data-view="phone"] .head{padding:1.7rem 1.15rem 5.5rem}
 html[data-view="phone"] .head h1{font-size:2rem}
 html[data-view="phone"] .head .lede{font-size:1.06rem;margin-top:1rem}
@@ -67,7 +67,7 @@ html[data-view="phone"] .head .read{margin-top:1.8rem;padding-top:1.05rem}
   html[data-view="phone"] .head{padding:3.2rem 1.1rem 2.2rem}
   html[data-view="phone"] .head .read{margin-top:1.5rem;padding-top:1rem}
   html[data-view="phone"] .scene{height:86vh}
-  html[data-view="phone"] .scene svg{width:auto;height:78vh;max-width:96%;max-height:none}
+  html[data-view="phone"] .scene svg{width:auto;height:39vh;max-width:48%;max-height:none}
   html[data-view="phone"] .run{height:94vh}           /* the whole build in about one screen */
   .viewtog{top:.4rem;right:.4rem}
   .viewtog button{padding:.4rem .55rem;font-size:9px}
@@ -86,6 +86,13 @@ html[data-ed="note"] .head>*{max-width:min(78ch,90vw)}
 html[data-ed="note"] .head h1{color:var(--amber)}
 html[data-ed="note"] .stage{padding-top:clamp(4rem,9vh,7rem)}
 html[data-ed="note"] .scene{top:3.4rem}
+/* note.css sizes every svg on a note page by width; this page needs the drawing sized by height,
+   so the selector has to out-rank it or the board fills the whole page width                    */
+html[data-ed="note"] body .scene svg{height:min(43vh,380px);width:auto;max-width:48%}
+html[data-ed="note"][data-view="phone"] body .scene svg{width:47%;height:auto;
+  max-height:min(28vh,280px)}
+@media (max-width:560px){html[data-ed="note"][data-view="phone"] body .scene svg{width:auto;
+  height:39vh;max-width:48%;max-height:none}}
 html[data-ed="note"] .viewtog{display:none}
 html[data-ed="note"] .head .read{margin-bottom:0}
 html[data-ed="note"] .stage{border-bottom:1px solid var(--hair)}
