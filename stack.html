@@ -168,11 +168,11 @@ html[data-ed="note"] .close a{color:var(--amber);text-decoration:none;border-bot
 .eid-card img{display:block;width:100%;height:auto}
 .eid-card .cap{display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:.85rem 1.1rem;background:var(--panel);font:500 11px/1.5 "JetBrains Mono",monospace;letter-spacing:.14em;text-transform:uppercase;color:var(--amber)}
 .eid-card .cap em{font-style:normal;color:var(--faint);letter-spacing:.06em;text-transform:none;font-family:Spectral,Georgia,serif;font-size:.92rem}
-.eid-live{background:var(--paper);position:relative;z-index:2;padding:2.6rem clamp(1.2rem,5vw,4rem) 0}
+.eid-live{background:var(--paper);position:relative;z-index:2;padding:2.6rem clamp(.6rem,2vw,1.6rem) 0}
 .eid-live .kick{margin:0 0 1rem;color:var(--faint)}
 .eid-live p.body{font:400 1.06rem/1.68 Spectral,Georgia,serif;color:var(--soft);margin:0 0 1.4rem;max-width:66ch}
-.eid-live iframe{display:block;width:100%;max-width:min(1080px,94vw);height:min(88vh,920px);margin:0 auto;border:1px solid var(--hair2);border-radius:12px;background:#101110}
-.eid-live .read{font:500 10.5px/1.7 "JetBrains Mono",monospace;letter-spacing:.13em;text-transform:uppercase;color:var(--faint);margin:1.4rem auto 0;max-width:min(1080px,94vw)}
+.eid-live iframe{display:block;width:100%;max-width:min(1560px,98vw);height:min(90vh,1000px);margin:0 auto;border:1px solid var(--hair2);border-radius:12px;background:#101110}
+.eid-live .read{font:500 10.5px/1.7 "JetBrains Mono",monospace;letter-spacing:.13em;text-transform:uppercase;color:var(--faint);margin:1.4rem auto 0;max-width:min(1560px,98vw)}
 .eid-live a{color:var(--amber)}
 </style>
 
@@ -405,10 +405,9 @@ VP.onScroll(paint); paint();
 })();
 </script>
 <section class="eid-live">
-  <p class="kick mono">the study, running right here</p>
-  <p class="body">The whole dashboard, live below in <b>demo mode</b>: every slide is the real app, and the model buttons replay the saved record — nothing is sent anywhere. Its <b>Introduction</b> slide carries the guided tour.</p>
+  <p class="kick mono">the demo</p>
   <iframe src="eid-experience-investigation.html?demo=1" title="Experience Investigation dashboard demo" loading="lazy"></iframe>
-  <p class="read">too small to read — <a href="eid-experience-investigation.html?demo=1">open the demo in a new tab</a></p>
+  <p class="read">too small to read — <a href="eid-experience-investigation.html?demo=1">open the demo in a new tab</a> · the code: <a href="https://github.com/jasonzheshiou/actuarial-ai-experience-study">github.com/jasonzheshiou/actuarial-ai-experience-study</a></p>
 </section>
 <p class="close">The arithmetic behind these boards is in <a href="/research/underwriting-output-variance.html">the variance study</a>, and the whole system is on <a href="https://github.com/jasonzheshiou/actuarial-ai-experience-study">GitHub</a>.</p><footer class="nfoot">
   <div class="shell">
