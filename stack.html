@@ -151,10 +151,10 @@ html[data-ed="note"] .close a{color:var(--amber);text-decoration:none;border-bot
 
 <header class="head">
 <p class="kick mono">a modular AI journey</p>
-<h1>The core first<br>The rest joined when ready</h1>
+<div class="htext"><h1>The core first<br>The rest joined when ready</h1>
 <p class="lede">AI adoption is a journey — transparent, modular, and testable at every step.</p>
 <p class="body">Statistics, LLM insights, answers, report — no AI joined the system until its output could be checked against the record. Each part stands alone, and can be replaced alone.</p>
-<p class="read">scroll to build the stack · the code is printed on the board · the line beside it says what the module does</p>
+<p class="read">scroll to build the stack · the code is printed on the board · the line beside it says what the module does</p></div>
 <a class="eid-card" href="eid-experience-investigation.html?demo=1" title="Open the dashboard demo">
   <img src="assets/eid-demo-preview.jpg" alt="The Experience Investigation dashboard: an eleven-slide sidebar on the left, the LLM Recommendations view with consensus bars on the right" loading="lazy" width="1500" height="940">
   <span class="cap">Click to open the Actuarial-AI-Experience-Study Dashboard demo<em>demo mode — saved results, no model calls</em></span>
@@ -162,7 +162,7 @@ html[data-ed="note"] .close a{color:var(--amber);text-decoration:none;border-bot
 
 </header>
 <style>
-@media(min-width:1000px){.head{display:grid;grid-template-columns:minmax(0,58ch) minmax(0,1fr);column-gap:clamp(2rem,4vw,4rem);align-items:start}.head>*{max-width:none}.head .kick,.head h1,.head .lede,.head .body{grid-column:1}.head .read{grid-column:1/-1}.head .eid-card{grid-column:2;grid-row:2/5;max-width:min(620px,100%);margin:2.2rem 0 0;justify-self:end}}
+@media(min-width:1000px){.head{display:grid;grid-template-columns:minmax(0,58ch) minmax(0,1fr);column-gap:clamp(2rem,4vw,4rem);align-items:start}.head>*{max-width:none}.head .kick{grid-column:1/-1}.head .htext{grid-column:1}.head .read{grid-column:1/-1}.head .eid-card{grid-column:2;grid-row:2;max-width:min(620px,100%);margin:1.1rem 0 0;justify-self:end}}
 .eid-card{display:block;max-width:min(860px,92vw);margin:1.6rem auto 0;border:1px solid var(--hair2);border-radius:12px;overflow:hidden;text-decoration:none;transition:border-color .18s ease,transform .18s ease,box-shadow .18s ease}
 .eid-card:hover{border-color:var(--amber);transform:translateY(-2px);box-shadow:0 16px 40px rgba(0,0,0,.5)}
 .eid-card img{display:block;width:100%;height:auto}
