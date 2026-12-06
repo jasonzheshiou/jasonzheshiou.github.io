@@ -1,4 +1,4 @@
-# Jason Ou · <sub>[jasonzheshiou.github.io](https://jasonzheshiou.github.io/)</sub>
+# Jason Ou · <sub>[jasonzheshiou-site.pages.dev](https://jasonzheshiou-site.pages.dev/)</sub>
 
 Building open-source life insurance AI ecosystems · Strategic Analytic Actuary (FIAA) · Senior Data Scientist
 
@@ -94,7 +94,7 @@ A model that is allowed to do anything cannot be governed. This workbench is bui
 deterministic core: the statistics never need a model, the model speaks only when a person presses it,
 and every answer carries where it came from.
 
-[actuarial-ai-experience-study](https://github.com/jasonzheshiou/actuarial-ai-experience-study) · [the design, as seven layers](https://jasonzheshiou.github.io/continuum.html)
+[actuarial-ai-experience-study](https://github.com/jasonzheshiou/actuarial-ai-experience-study) · [the design, as seven layers](https://jasonzheshiou-site.pages.dev/continuum)
 
 ---
 
@@ -137,7 +137,7 @@ Fellow of the Institute of Actuaries of Australia, Actuaries Institute, Dec 2021
 
 ## Elsewhere
 
-[The site](https://jasonzheshiou.github.io/) — the same material, with the ecosystem as a drawing you
+[The site](https://jasonzheshiou-site.pages.dev/) — the same material, with the ecosystem as a drawing you
 can move through.
 
 [LinkedIn](https://www.linkedin.com/in/zheshi-jason-ou-8780203a) · ouzheshi@gmail.com

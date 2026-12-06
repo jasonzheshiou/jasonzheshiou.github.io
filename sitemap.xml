@@ -1,15 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://jasonzheshiou.github.io/</loc><changefreq>monthly</changefreq><priority>1.0</priority></url>
-  <url><loc>https://jasonzheshiou.github.io/research/life-insurance-experience-bench.html</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
-  <url><loc>https://jasonzheshiou.github.io/research/underwriting-output-variance.html</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
-  <url><loc>https://jasonzheshiou.github.io/research/findings.html</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
-  <url><loc>https://jasonzheshiou.github.io/ecosystem.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://jasonzheshiou.github.io/writing.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://jasonzheshiou.github.io/projects.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://jasonzheshiou.github.io/method.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://jasonzheshiou.github.io/pixel.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://jasonzheshiou.github.io/continuum.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://jasonzheshiou.github.io/stack.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://jasonzheshiou.github.io/about.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://jasonzheshiou-site.pages.dev/</loc><changefreq>monthly</changefreq><priority>1.0</priority></url>
+  <url><loc>https://jasonzheshiou-site.pages.dev/research/life-insurance-experience-bench</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://jasonzheshiou-site.pages.dev/research/underwriting-output-variance</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://jasonzheshiou-site.pages.dev/research/findings</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://jasonzheshiou-site.pages.dev/ecosystem</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://jasonzheshiou-site.pages.dev/writing</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://jasonzheshiou-site.pages.dev/method</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://jasonzheshiou-site.pages.dev/eid-experience-investigation</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://jasonzheshiou-site.pages.dev/projects</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://jasonzheshiou-site.pages.dev/continuum</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://jasonzheshiou-site.pages.dev/stack</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://jasonzheshiou-site.pages.dev/posts/2026-10-19-two-in-five</loc><changefreq>yearly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://jasonzheshiou-site.pages.dev/pixel</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://jasonzheshiou-site.pages.dev/about</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://jasonzheshiou-site.pages.dev/life-insurance-experience</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
 </urlset>
