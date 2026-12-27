@@ -1,0 +1,7 @@
+html,body{margin:0;height:100%;background:#0d0b16;overflow:hidden}
+#game{position:fixed;inset:0;display:grid;place-items:center}
+#cv{image-rendering:pixelated;image-rendering:crisp-edges;background:#181425;max-width:100vw;max-height:100vh;aspect-ratio:16/9;width:100vw;height:auto;touch-action:manipulation;cursor:pointer}
+@media (orientation:portrait){#cv{width:100vw}}
+#start{position:absolute;left:50%;top:58%;transform:translate(-50%,-50%);font:700 20px ui-monospace,monospace;color:#ffd35c;background:#181425;border:3px solid #ffd35c;padding:16px 26px;cursor:pointer;letter-spacing:1px}
+#start:hover{background:#ff7a1a;color:#181425;border-color:#ff7a1a}
+#start.hide{display:none}
