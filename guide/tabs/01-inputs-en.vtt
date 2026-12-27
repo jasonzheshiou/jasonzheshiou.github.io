@@ -1,0 +1,22 @@
+WEBVTT
+
+00:00:00.901 --> 00:00:10.421
+This is the A E experience study app. Ten tabs, one rule: Python does every calculation. The browser only places numbers the engine exported.
+
+00:00:10.723 --> 00:00:16.963
+Start here: run fresh numbers. Nothing saved, nothing staged — a completely new visitor.
+
+00:00:17.083 --> 00:00:19.243
+Tab one. Inputs.
+
+00:00:20.311 --> 00:00:28.471
+Seven controls: the policy register, claims, exposure, and the pricing files, exactly as this run pinned them.
+
+00:00:28.826 --> 00:00:36.106
+Each control shows the real file behind it and its hash. The engine hashes the bytes, not the filenames.
+
+00:00:37.077 --> 00:00:45.797
+Swap a file and the hash changes, and the engine says so. A wrong file is refused with the exact missing columns, never half read.
+
+00:00:45.955 --> 00:00:51.395
+Nothing runs without a byte you can point at. Next: the assumptions behind the expected.

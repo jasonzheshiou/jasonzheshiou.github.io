@@ -1,0 +1,43 @@
+WEBVTT
+
+00:00:00.902 --> 00:00:07.462
+This is how you use the finished engine, as a human. Three doors on the front page, ten rooms behind them.
+
+00:00:10.629 --> 00:00:18.149
+Start from a saved run — the exact bytes the engine published that day, hashes and all. Nothing is recomputed on the way in.
+
+00:00:19.077 --> 00:00:30.277
+Findings: one card per benefit, each with its A E — actual claims divided by expected. One point one five means about fifteen percent more claims than pricing assumed.
+
+00:00:31.946 --> 00:00:40.426
+Open the card that ran hottest, and the engine's own year-by-year plot appears: every point an exported row, the dashed line parity.
+
+00:00:43.896 --> 00:00:51.816
+Under the plot, the engine's verdict — survives, four years above parity — with a link into the engine card behind the numbers.
+
+00:00:52.874 --> 00:01:01.274
+The diagram view opens on the very card that made that plot: the python that ran, the values it printed, the build digest.
+
+00:01:05.557 --> 00:01:14.117
+The pivot bench re-cuts actual over expected by any combination you choose — ratios and sums come back from python, not from the browser.
+
+00:01:18.043 --> 00:01:24.523
+Pick a cut, the answer returns. Change the cut, it is a fresh engine job with fresh digests.
+
+00:01:25.796 --> 00:01:28.276
+Ask the assistant about what you are looking at.
+
+00:01:30.844 --> 00:01:38.124
+It answers from the exported facts of this exact frame — every figure it quotes was calculated upstream and is on the sheet.
+
+00:01:40.437 --> 00:01:47.397
+The diagram view is the whole engine: the libraries it imported, every calculation card, the graph they form.
+
+00:01:49.252 --> 00:01:57.652
+Open any card: the actual python it runs and the values it printed. Input to code to output, traced without leaving the app.
+
+00:01:59.817 --> 00:02:07.977
+Sign-off keeps four approvals on the record itself — inputs, assumptions, run, calculation. Anyone can check who vouched for what.
+
+00:02:09.314 --> 00:02:17.234
+And the output is what the run publishes, sealed with the build digest. Download the engine and prove every number, anywhere.

@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:05.589 --> 00:00:12.149
+Press run. The engine starts right here, from the exact files the Inputs tab pinned.
+
+00:00:30.528 --> 00:00:35.728
+Seventeen engine steps turn the source files into exposure, claims, and yearly grids.
+
+00:00:54.111 --> 00:00:58.751
+Every figure is calculated in Python. The browser never does the math.
+
+00:01:17.126 --> 00:01:21.926
+As the steps finish, the browser draws only the bytes the engine exported.
+
+00:01:21.586 --> 00:01:27.986
+Eleven hundred sixty eight of eleven hundred sixty eight checks tie every figure to the study's published frames.
+
+00:01:28.961 --> 00:01:38.401
+A finished run saves itself as an immutable record. That same record carries every later tab. Next: what the numbers actually say.
