@@ -1,0 +1,20 @@
+1
+00:00:03,216 --> 00:00:10,016
+Seven cards hold the pricing basis: how each benefit was expected to behave, at what rates, by which factors.
+
+2
+00:00:10,857 --> 00:00:17,897
+Open a card. The assumption tables are the same bytes the engine priced with, and each card says what it moved.
+
+3
+00:00:24,003 --> 00:00:37,283
+Inside every card, load your own file: bring your own pricing curve and the next run re-prices against it. Seven cards, seven pickers — we cancel every one, so the pinned baseline stays.
+
+4
+00:00:38,165 --> 00:00:46,245
+Swap a pricing file here and the next run re-prices live against it. The engine keeps the definition in one auditable card.
+
+5
+00:00:46,296 --> 00:00:52,696
+Sign-off later records that you checked these, against their hashes. Next: run the engine.
+

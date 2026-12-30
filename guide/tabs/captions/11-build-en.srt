@@ -1,0 +1,48 @@
+1
+00:00:01,859 --> 00:00:09,619
+Every number this app prints is calculated by one clean Python engine. Watch one get built, card by card.
+
+2
+00:00:09,414 --> 00:00:24,774
+The rule goes first: python is the only calculator. The browser may place, slice and draw, and never calculates. The engine lands as cards on shelves — thirteen inputs, six definitions, seventeen calculations.
+
+3
+00:00:24,581 --> 00:00:28,181
+The engineer starts from the inputs: hash everything that lands.
+
+4
+00:00:29,389 --> 00:00:36,189
+Input card by input card, each stamped with its own digest. The bytes themselves are the evidence.
+
+5
+00:00:35,991 --> 00:00:40,551
+Now every definition gets its own card, with the python that decides it.
+
+6
+00:00:43,562 --> 00:00:50,202
+The A E card opens on its real lines: observed claims over expected claims, and nothing else.
+
+7
+00:00:49,999 --> 00:00:56,239
+Six definitions, six python cards. Lines of that python running in the browser: zero.
+
+8
+00:00:56,036 --> 00:00:58,756
+Now the calculations. Nothing hidden.
+
+9
+00:01:00,062 --> 00:01:07,742
+Seventeen calculation cards — grids, factors, screens. Every card declares what it consumes and what it exports.
+
+10
+00:01:07,681 --> 00:01:16,081
+Then inference, pivots, the assistant and the published output. Fifty-one cards, sixty-four links, one python-only engine.
+
+11
+00:01:17,422 --> 00:01:25,262
+Prove it. The engine re-reads its own release — 1,168 of 1,168 checks pass.
+
+12
+00:01:25,061 --> 00:01:31,061
+Same cards, same hashes, every single build. That is the engine that proves its own numbers.
+

@@ -1,0 +1,67 @@
+WEBVTT
+
+00:00:01.631 --> 00:00:11.071
+Desktop review: the same route as the phone, on the downloadable Tektite Engine repo — cloned fresh and opened from its own folder, the way a new user opens it.
+
+00:00:11.417 --> 00:00:18.137
+The door: three ways in — open a saved report, start a new process, or see how it works.
+
+00:00:19.040 --> 00:00:24.800
+Inputs: seven study files, every one hashed by the engine and shown with its digest.
+
+00:01:49.077 --> 00:02:12.837
+Now update the study the way a human does, from the downloaded repo: click load your own file on every input and pick the six study files from the Source folder, one at a time — the app hashes each one right here. The EID benchmark frames stay as shipped. Then put the shipped files back with one click each: this build runs on the bytes it shipped, and the engine refuses to mix in anything else.
+
+00:02:12.959 --> 00:02:17.919
+Up top, the tabs are numbered steps, the pipeline grouped from the study's insights. One click jumps to Findings.
+
+00:03:51.734 --> 00:04:03.974
+Same on Assumptions: seven of your own curve files, each picked from your own folder with your own filename — the app accepts any bytes you hand it. Then scroll to the bottom — content ends clear of the footer.
+
+00:04:21.224 --> 00:04:27.944
+Run everything. The python engine sweeps the whole book, every check on this page.
+
+00:04:30.799 --> 00:04:39.119
+The green summary: eleven sixty-eight of eleven sixty-eight, saved automatically as its own record.
+
+00:04:40.654 --> 00:04:48.334
+Findings: five cards — Death, CI, TPD, IP and IP Termination. Open the IP card.
+
+00:04:49.860 --> 00:04:55.620
+Inside the card: the A/E by year chart, and one layer deeper the exported factor bars — full size on desktop.
+
+00:04:56.829 --> 00:04:59.229
+Pivot bench: re-cut the exported cubes any way Excel would, totals added from the full figures.
+
+00:04:59.555 --> 00:05:04.995
+Put the table into the report.
+
+00:05:07.323 --> 00:05:13.163
+Output: every block draws the real graph right here, with its provenance beside it.
+
+00:05:14.538 --> 00:05:19.018
+Click a block and it opens where it came from — straight to the frame that drew it, with the graph on screen.
+
+00:05:20.623 --> 00:05:25.583
+Take it out: the block leaves the report at once — the toggle says so on the bench it came from.
+
+00:05:27.105 --> 00:05:31.425
+And put it back: one click either way, and the report is exactly what you save.
+
+00:05:34.627 --> 00:05:40.227
+Save this report and comments as its own immutable review record.
+
+00:05:41.924 --> 00:05:49.364
+Back to the door: choose a saved run. One row per record, newest first.
+
+00:05:49.554 --> 00:05:57.554
+Open it: the banner says viewing recorded run, and every figure is the record's own bytes, not the live build.
+
+00:05:59.068 --> 00:06:03.868
+Sign off: four sections on the record itself, collapsed by default. Expand Inputs and the section waits ready to sign.
+
+00:06:11.025 --> 00:06:20.785
+The AI Assistant opens as a drawer and answers from the exported facts alone.
+
+00:06:21.789 --> 00:06:32.109
+Same route, same results as the phone: run, save, open, add, remove, sign off, ask. Verified at fourteen forty by nine hundred.

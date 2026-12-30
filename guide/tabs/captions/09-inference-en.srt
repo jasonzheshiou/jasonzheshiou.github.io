@@ -1,0 +1,16 @@
+1
+00:00:04,310 --> 00:00:10,150
+Seventy findings from the engine's own statistical screen, sorted by how strong the evidence is.
+
+2
+00:00:11,440 --> 00:00:19,680
+Each finding names itself plainly, like I P overall spike up twenty twenty to twenty twenty two, and draws its own evidence chart.
+
+3
+00:00:20,501 --> 00:00:27,461
+The shaded band is counting uncertainty. Dashed lines show what the detector fitted. Axes named, everything labeled.
+
+4
+00:00:28,325 --> 00:00:33,205
+Nothing here is drawn that the engine did not say. Next: the A I frame.
+

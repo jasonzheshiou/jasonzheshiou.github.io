@@ -1,0 +1,20 @@
+1
+00:00:04,935 --> 00:00:10,215
+Press run everything. The engine starts right here, from the exact files the Inputs tab pinned.
+
+2
+00:00:15,077 --> 00:00:25,397
+Seventeen engine steps turn the source files into exposure, claims, and yearly grids. Every figure is calculated in Python — the browser never does the math.
+
+3
+00:00:27,777 --> 00:00:34,017
+As the sweep finishes, the bar lands full green — the browser draws only bytes the engine exported.
+
+4
+00:00:33,678 --> 00:00:40,718
+Eleven hundred sixty eight of eleven hundred sixty eight checks tie every figure to the study's published frames.
+
+5
+00:00:41,676 --> 00:00:50,396
+A finished run saves itself as an immutable record. That same record carries every later tab. Next: what the numbers actually say.
+

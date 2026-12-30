@@ -1,0 +1,80 @@
+1
+00:00:01,602 --> 00:00:11,602
+Phone review, round three: this time the app is the one anyone can download — a fresh clone of the Tektite Engine repo on GitHub, run straight from its own folder. Same phone, same process, verified by eye.
+
+2
+00:00:11,920 --> 00:00:16,400
+Start at Inputs. The door and the entry still work as they did.
+
+3
+00:01:40,740 --> 00:02:03,780
+Now update the study the way a human does, from the downloaded repo: click load your own file on every input and pick the six study files from the Source folder, one at a time — the app hashes each one right here. The EID benchmark frames stay as shipped. Then put the shipped files back with one click each: this build runs on the bytes it shipped, and the engine refuses to mix in anything else.
+
+4
+00:02:04,789 --> 00:02:12,709
+Tab control, fixed. The eleven nameless dots are now named chips you can scroll and tap. One tap jumps to Findings.
+
+5
+00:03:46,447 --> 00:03:58,687
+Same on Assumptions: seven of your own curve files, each picked from your own folder with your own filename — the app accepts any bytes you hand it. Then scroll to the bottom — content ends clear of the footer.
+
+6
+00:04:11,795 --> 00:04:16,355
+Run everything. The python engine sweeps the whole book on this phone.
+
+7
+00:04:19,297 --> 00:04:22,737
+The green summary sits above the footer, fully readable.
+
+8
+00:04:24,371 --> 00:04:29,171
+Findings with a live run: five cards, and the IP card opens its evidence.
+
+9
+00:04:30,495 --> 00:04:36,175
+Its A/E chart now draws on the phone, from the same exported bytes the desktop draws.
+
+10
+00:04:37,383 --> 00:04:41,623
+Pivot bench on a phone: fields, shapes, live cuts.
+
+11
+00:04:41,939 --> 00:04:45,219
+Put the table into the report, exactly as before.
+
+12
+00:04:47,745 --> 00:04:54,625
+Output draws the real graph right in the block. Full screen: the whole chart. Defect two, fixed.
+
+13
+00:04:56,821 --> 00:05:00,741
+Save this report and comments as its own immutable review record.
+
+14
+00:05:02,420 --> 00:05:07,620
+Open the door again and choose a saved run. The picker is one row per record.
+
+15
+00:05:07,835 --> 00:05:13,115
+Open it: the banner says viewing recorded run, and every figure is the record's own.
+
+16
+00:05:14,634 --> 00:05:20,954
+Sign off keeps its four sections on the record. Expand Inputs and the section is ready to sign.
+
+17
+00:05:21,087 --> 00:05:25,807
+The AI Assistant opens from its chip, now clear of the footer buttons.
+
+18
+00:05:25,515 --> 00:05:27,915
+Type a question, straight into the drawer.
+
+19
+00:05:33,639 --> 00:05:37,479
+It answers from the exported facts, same as before.
+
+20
+00:05:38,385 --> 00:05:50,065
+Three defects, three fixes, verified on a 390-pixel phone: named tabs, a footer that keeps clear, and the graphs that were hidden now draw everywhere.
+

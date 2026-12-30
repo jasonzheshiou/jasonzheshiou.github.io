@@ -1,0 +1,56 @@
+1
+00:00:02,466 --> 00:00:09,026
+This is how you use the finished engine, as a human. Three doors on the front page, ten rooms behind them.
+
+2
+00:00:12,161 --> 00:00:19,681
+Start from a saved run — the exact bytes the engine published that day, hashes and all. Nothing is recomputed on the way in.
+
+3
+00:00:20,698 --> 00:00:31,898
+Findings: one card per benefit, each with its A E — actual claims divided by expected. One point one five means about fifteen percent more claims than pricing assumed.
+
+4
+00:00:33,578 --> 00:00:42,058
+Open the card that ran hottest, and the engine's own year-by-year plot appears: every point an exported row, the dashed line parity.
+
+5
+00:00:45,510 --> 00:00:53,430
+Under the plot, the engine's verdict — survives, four years above parity — with a link into the engine card behind the numbers.
+
+6
+00:00:54,488 --> 00:01:02,888
+The diagram view opens on the very card that made that plot: the python that ran, the values it printed, the build digest.
+
+7
+00:01:07,092 --> 00:01:15,652
+The pivot bench re-cuts actual over expected by any combination you choose — ratios and sums come back from python, not from the browser.
+
+8
+00:01:19,541 --> 00:01:26,021
+Pick a cut, the answer returns. Change the cut, it is a fresh engine job with fresh digests.
+
+9
+00:01:27,240 --> 00:01:29,720
+Ask the assistant about what you are looking at.
+
+10
+00:01:32,286 --> 00:01:39,566
+It answers from the exported facts of this exact frame — every figure it quotes was calculated upstream and is on the sheet.
+
+11
+00:01:41,819 --> 00:01:48,779
+The diagram view is the whole engine: the libraries it imported, every calculation card, the graph they form.
+
+12
+00:01:50,569 --> 00:01:58,969
+Open any card: the actual python it runs and the values it printed. Input to code to output, traced without leaving the app.
+
+13
+00:02:01,285 --> 00:02:10,485
+Sign-off keeps four approvals on the record itself — inputs, assumptions, the calculation, and the output. Anyone can check who vouched for what.
+
+14
+00:02:11,807 --> 00:02:19,727
+And the output is what the run publishes, sealed with the build digest. Download the engine and prove every number, anywhere.
+

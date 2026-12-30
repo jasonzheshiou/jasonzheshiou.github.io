@@ -1,0 +1,32 @@
+1
+00:00:00,901 --> 00:00:09,781
+This is the A E experience study app. Ten tabs, one rule: Python does every calculation. The browser only places numbers the engine exported.
+
+2
+00:00:10,047 --> 00:00:16,447
+Start here: start at Inputs. Nothing saved, nothing staged — a completely new visitor.
+
+3
+00:00:16,559 --> 00:00:18,799
+Tab one. Inputs.
+
+4
+00:00:19,855 --> 00:00:27,615
+Seven controls: the policy register, claims, exposure, and the pricing files, exactly as this run pinned them.
+
+5
+00:00:27,988 --> 00:00:35,108
+Each control shows the real file behind it and its hash. The engine hashes the bytes, not the filenames.
+
+6
+00:00:36,071 --> 00:00:45,271
+Swap a file and the hash changes, and the engine says so. A wrong file is refused with the exact missing columns, never half read.
+
+7
+00:00:52,390 --> 00:01:05,750
+And this button, on every one of the seven files, is how a person brings their own data: load your own file. Each click opens the browser's picker; here we choose nothing and cancel, and the pinned release stays in place.
+
+8
+00:01:06,620 --> 00:01:11,820
+Nothing runs without a byte you can point at. Next: the assumptions behind the expected.
+

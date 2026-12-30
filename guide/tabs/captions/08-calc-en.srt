@@ -1,0 +1,16 @@
+1
+00:00:06,990 --> 00:00:11,550
+Fifty one engine steps, sixty four links, every one an auditable card.
+
+2
+00:00:13,524 --> 00:00:19,524
+Open any step and the actual Python it ran appears, with the exact values it exported.
+
+3
+00:00:20,391 --> 00:00:25,191
+This is where the sign-off on the calculation earns its name: you can read what ran.
+
+4
+00:00:25,245 --> 00:00:27,965
+Next: what the engine found on its own.
+

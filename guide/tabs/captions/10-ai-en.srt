@@ -1,0 +1,20 @@
+1
+00:00:05,290 --> 00:00:10,250
+Demo mode replays a reading this build actually recorded. No request leaves the browser.
+
+2
+00:00:11,019 --> 00:00:18,139
+Every claim counts how many recorded samplings made it. One of one. Two of two. Support you can see.
+
+3
+00:00:19,103 --> 00:00:23,903
+Each claim wears the engine's own title and the same chart the Inference tab drew.
+
+4
+00:00:25,728 --> 00:00:29,968
+The gear panel holds your model endpoint, kept on this browser only.
+
+5
+00:00:30,119 --> 00:00:34,919
+Ten tabs, one engine, every number provable. That is the app.
+

@@ -1,0 +1,51 @@
+1
+00:00:00,380 --> 00:00:06,240
+Does this feel familiar? Too many spreadsheet tabs and calculations can become messy to update and maintain.
+
+2
+00:00:07,660 --> 00:00:13,260
+When you try to maintain or trace a calculation, you have to work through all those interlinked nodes and links.
+
+3
+00:00:15,440 --> 00:00:26,060
+In the AI era, you no longer have to manoeuvre through the process. Ask the AI assistant to help update it from a pc or even a phone, while the pipeline stays transparent and auditable.
+
+4
+00:00:28,940 --> 00:00:39,960
+In the AI era, updating the Tektite Engine should not mean manoeuvring through a black box. Input, calculation and output remain visible, so assistance never hides the evidence.
+
+5
+00:00:42,100 --> 00:00:53,040
+Inputs, definitions, calculations, outputs and the supporting tools are organised on one clear shelf. You can see what is there, add more without losing transparency, and make sense of the whole Tektite Engine.
+
+6
+00:00:55,080 --> 00:01:05,320
+The core principle is simple: AI can help write or place components, but every part still follows Input → Calculation → Output. Here is a clear snapshot of the input.
+
+7
+00:01:07,480 --> 00:01:13,140
+You can clearly see the Python code used to manipulate the input and produce the A/E-by-benefit result.
+
+8
+00:01:15,300 --> 00:01:23,480
+Then you can see exactly what the calculation produces: the published table and the engine-drawn graph, clearly presented below the diagram.
+
+9
+00:01:25,800 --> 00:01:32,580
+All the information stays together in a clear card on the shelf, with traceable diagram views from input through Python to output.
+
+10
+00:01:34,860 --> 00:01:43,100
+At the same time, the user interface stays intuitive. On the desktop, read the input, follow the calculation, and review the output.
+
+11
+00:01:44,360 --> 00:01:49,780
+The AI assistant can help update the Tektite Engine, while the input, the code and the evidence stay visible.
+
+12
+00:01:52,040 --> 00:01:56,800
+And on the phone, the same five steps stay in view, with the audit trail still visible.
+
+13
+00:01:59,120 --> 00:02:03,180
+The Tektite Engine. Update anywhere. Prove every number.
