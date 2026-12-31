@@ -21,17 +21,20 @@ html[data-ed="note"] .head{padding-top:6.2rem;padding-bottom:2rem}
 html[data-ed="note"] .head h1{color:var(--amber);font-size:clamp(2.3rem,5.5vw,4.4rem);line-height:1.08}
 html[data-ed="note"] .head .lede{font-size:clamp(1.15rem,2.3vw,1.55rem);line-height:1.5}
 html[data-ed="note"] .head .body{max-width:66ch}
-.engine-film,.eid-live{position:relative;z-index:2;padding:3.2rem clamp(.8rem,3vw,2.6rem) 0;max-width:min(1320px,100vw);margin:0 auto}
+html,body{overflow-x:clip}
+.engine-film,.eid-live{position:relative;z-index:2;padding:3.2rem clamp(.8rem,3vw,2.6rem) 0;max-width:min(1320px,100%);margin:0 auto}
 .engine-film .kick,.eid-live .kick{margin:0 0 1rem;color:var(--faint)}
 .engine-film figure{margin:0}
 .engine-film video{display:block;width:100%;aspect-ratio:16/9;background:#000;border:1px solid var(--hair2);border-radius:12px}
 .engine-film figcaption{margin:.9rem auto 0;max-width:min(1320px,100%);font:500 10.5px/1.7 "JetBrains Mono",monospace;letter-spacing:.13em;text-transform:uppercase;color:var(--faint)}
-.eid-live iframe{display:block;width:100%;height:min(90vh,1000px);border:1px solid var(--hair2);border-radius:12px;background:#101110}
+.eid-live{--embed-edge:clamp(.8rem,3vw,2.6rem)}
+.eid-live iframe{display:block;width:calc(100% + (2 * var(--embed-edge)));margin-inline:calc(-1 * var(--embed-edge));height:min(90vh,1000px);border:1px solid var(--hair2);border-radius:12px;background:#101110}
 .eid-live .close{max-width:75ch;margin:1.4rem auto 0;color:var(--soft);font-size:1.02rem}
 .eid-live a{color:var(--amber)}
 @media(max-width:700px){
   .engine-film,.eid-live{padding:2.5rem .8rem 0}
-  .eid-live iframe{height:85vh}
+  .engine-film video{border-left:0;border-right:0;border-radius:0}
+  .eid-live iframe{width:calc(100% + 1.6rem);margin-inline:-.8rem;height:min(92vh,900px);border-left:0;border-right:0;border-radius:0}
 }
 </style>
 </head><body>
