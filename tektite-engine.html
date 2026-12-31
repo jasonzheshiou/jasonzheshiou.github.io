@@ -68,7 +68,7 @@ html,body{overflow-x:clip}
 
 <section class="eid-live" aria-labelledby="app-title">
   <p class="kick mono" id="app-title">the live engine</p>
-  <iframe src="/tektite-engine-app.html" title="Tektite Engine live application" loading="lazy"></iframe>
+  <iframe id="engine-frame" src="/tektite-engine-app.html" title="Tektite Engine live application" loading="lazy"></iframe>
   <p class="close">Too small to read? <a href="/tektite-engine-app.html" target="_blank" rel="noopener">open the engine in a new tab</a> — or inspect the <a href="https://github.com/jasonzheshiou/tektite-engine">source and checks</a>.</p>
 </section>
 
@@ -88,4 +88,23 @@ html,body{overflow-x:clip}
   </div>
 </footer>
 </div>
+<script>
+(function () {
+  var frame = document.getElementById("engine-frame");
+  if (!frame) return;
+  var css = "@media(max-width:950px){.stx-frame-tabs{flex-wrap:wrap!important;overflow-x:hidden!important;row-gap:.35rem!important;column-gap:.3rem!important;padding-bottom:.15rem!important}.stx-frame-tabs .stx-dottab{flex:0 1 auto!important;min-width:0!important;white-space:normal!important}}";
+  function fitEmbed() {
+    try {
+      var doc = frame.contentDocument;
+      if (!doc || !doc.head || doc.getElementById("engine-embed-fit")) return;
+      var style = doc.createElement("style");
+      style.id = "engine-embed-fit";
+      style.textContent = css;
+      doc.head.appendChild(style);
+    } catch (ignored) {}
+  }
+  frame.addEventListener("load", fitEmbed);
+  fitEmbed();
+})();
+</script>
 </body></html>
