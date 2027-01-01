@@ -19,7 +19,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,300;0,400;0,500;0,600;1,400&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/assets/note.css">
 <link rel="stylesheet" href="/assets/eco.css">
-<link rel="stylesheet" href="/assets/reverse-04.css?v=3">
+<link rel="stylesheet" href="/assets/reverse-04.css?v=4">
 <script src="/assets/site.js" defer></script>
 <script src="/assets/note.js" defer></script>
 <script src="/assets/reverse-04.js" defer></script>
@@ -45,48 +45,65 @@
   <div class="reference-copy"><span class="kicker">governance 01</span><h3><a href="/tektite-engine">Transparency and auditability are designed in from the ground up</a></h3><p>AI-assisted coding is bounded within clear categories (Input–Calculation–Output blocks), with traceable inputs, code, and outputs, so a human can trace, understand, and verify each component individually.</p><div class="card-links"><a href="/tektite-engine">see the engine capabilities</a><a href="https://github.com/jasonzheshiou/tektite-engine">engine source</a></div></div>
 </article>
 <article class="reference-card governance-card">
-  <a class="reference-visual visual-link" href="/stack.html" aria-label="Open The modular design of an actuarial AI system"><svg class="reference-svg" viewBox="0 0 640 360" role="img" aria-label="Animated modular architecture with independent modules" focusable="false">
+  <a class="reference-visual visual-link" href="/stack.html" aria-label="Open The modular design of an actuarial AI system"><svg class="reference-svg" viewBox="0 0 640 360" role="img" aria-label="Animated stack of independent actuarial AI modules with one replaceable layer" focusable="false">
   <rect width="640" height="360" fill="var(--panel2)"/>
   <path d="M0 90H640M0 180H640M0 270H640M160 0V360M320 0V360M480 0V360" stroke="var(--hair)" stroke-width="1" opacity=".55"/>
-  <text x="42" y="48" fill="var(--dim)" font-family="JetBrains Mono, monospace" font-size="12" letter-spacing="1.5">MODULE / 02</text>
-  <rect x="62" y="112" width="142" height="82" rx="3" fill="var(--panel)" stroke="var(--hair2)" stroke-width="2" class="svg-float"/>
-  <rect x="249" y="112" width="142" height="82" rx="3" fill="var(--panel)" stroke="var(--amber)" stroke-width="2" class="svg-float svg-delay"/>
-  <rect x="436" y="112" width="142" height="82" rx="3" fill="var(--panel)" stroke="var(--hair2)" stroke-width="2" class="svg-float"/>
-  <path class="svg-flow" d="M204 153H249M391 153H436" stroke="var(--amber)" stroke-width="2" fill="none"/>
-  <circle class="svg-pulse" cx="320" cy="153" r="9" fill="var(--amber)"/>
-  <text x="82" y="158" fill="var(--soft)" font-family="JetBrains Mono, monospace" font-size="11" letter-spacing="1.5">INPUT</text><text x="275" y="158" fill="var(--amber)" font-family="JetBrains Mono, monospace" font-size="11" letter-spacing="1.5">CHECK</text><text x="461" y="158" fill="var(--soft)" font-family="JetBrains Mono, monospace" font-size="11" letter-spacing="1.5">OUTPUT</text>
-  <path d="M82 246H558" stroke="var(--hair2)" stroke-width="2"/>
-  <text x="82" y="278" fill="var(--dim)" font-family="JetBrains Mono, monospace" font-size="11" letter-spacing="1.5">EACH PART CAN BE REPLACED ALONE</text>
+  <text x="42" y="48" fill="var(--dim)" font-family="JetBrains Mono, monospace" font-size="12" letter-spacing="1.5">MODULAR STACK / 02</text>
+  <path d="M154 82V276M154 82H178M154 276H178M154 101H190M154 174H220M154 247H250" stroke="var(--hair2)" stroke-width="2" fill="none"/>
+  <rect x="190" y="72" width="250" height="58" rx="4" fill="var(--panel)" stroke="var(--hair2)" stroke-width="2" class="svg-float"/>
+  <rect x="220" y="145" width="250" height="58" rx="4" fill="var(--panel)" stroke="var(--amber)" stroke-width="2" class="svg-float svg-delay"/>
+  <rect x="250" y="218" width="250" height="58" rx="4" fill="var(--panel)" stroke="var(--hair2)" stroke-width="2" class="svg-float"/>
+  <path d="M190 130L220 145M470 130L500 145M220 203L250 218M470 203L500 218" stroke="var(--hair2)" stroke-width="2"/>
+  <path class="svg-flow" d="M500 174H520" stroke="var(--amber)" stroke-width="2" fill="none"/>
+  <rect x="520" y="145" width="70" height="58" rx="3" fill="var(--panel)" stroke="var(--amber)" stroke-width="2" class="svg-pulse"/>
+  <text x="214" y="107" fill="var(--soft)" font-family="JetBrains Mono, monospace" font-size="11" letter-spacing="1.5">INPUT</text>
+  <text x="244" y="180" fill="var(--amber)" font-family="JetBrains Mono, monospace" font-size="11" letter-spacing="1.5">MODEL</text>
+  <text x="274" y="253" fill="var(--soft)" font-family="JetBrains Mono, monospace" font-size="11" letter-spacing="1.5">CHECK</text>
+  <text x="535" y="180" fill="var(--amber)" font-family="JetBrains Mono, monospace" font-size="10" letter-spacing="1">NEW</text>
+  <text x="190" y="314" fill="var(--dim)" font-family="JetBrains Mono, monospace" font-size="11" letter-spacing="1.5">EACH LAYER CAN BE REPLACED ALONE</text>
 </svg><span class="visual-badge">ANIMATED SVG</span></a>
   <div class="reference-copy"><span class="kicker">governance 02</span><h3><a href="/stack.html">The modular design of an actuarial AI system</a></h3><p>AI adoption is a journey — transparent, modular, and testable at every step. No AI joined the system until its output could be checked against the record; each part stands alone, and can be replaced alone.</p><div class="card-links"><a href="https://github.com/jasonzheshiou/actuarial-ai-experience-study">actuarial-ai-experience-study</a><a href="/stack.html">the stack, board by board</a></div></div>
 </article>
 <article class="reference-card governance-card">
-  <a class="reference-visual visual-link" href="https://github.com/jasonzheshiou/Multi-Agents_Underwriter/blob/main/Measuring_and_Managing_Output_Uncertainty_in_LLM-Based_Underwriting.md" aria-label="Open Managing an LLM through a stochastic lens"><svg class="reference-svg" viewBox="0 0 640 360" role="img" aria-label="Animated repeated decision paths showing output variance" focusable="false">
+  <a class="reference-visual visual-link" href="https://github.com/jasonzheshiou/Multi-Agents_Underwriter/blob/main/Measuring_and_Managing_Output_Uncertainty_in_LLM-Based_Underwriting.md" aria-label="Open Managing an LLM through a stochastic lens"><svg class="reference-svg" viewBox="0 0 640 360" role="img" aria-label="Animated asymmetric probability density curve with a mode and long right tail, not a cumulative distribution" focusable="false">
   <rect width="640" height="360" fill="var(--panel2)"/>
   <path d="M0 90H640M0 180H640M0 270H640M160 0V360M320 0V360M480 0V360" stroke="var(--hair)" stroke-width="1" opacity=".55"/>
-  <text x="42" y="48" fill="var(--dim)" font-family="JetBrains Mono, monospace" font-size="12" letter-spacing="1.5">SAME CASE / REPEATED RUNS</text>
-  <path d="M62 262H578" stroke="var(--hair2)" stroke-width="2"/>
-  <path class="svg-flow" d="M62 262C142 262 142 102 222 102S302 262 382 262 462 102 578 102" stroke="var(--amber)" stroke-width="3" fill="none"/>
-  <path d="M62 214C142 214 142 154 222 154S302 214 382 214 462 154 578 154" stroke="var(--soft)" stroke-width="2" fill="none" opacity=".65"/>
-  <circle class="svg-pulse" cx="222" cy="102" r="10" fill="var(--amber)"/>
-  <circle class="svg-pulse svg-delay" cx="382" cy="262" r="10" fill="var(--amber)"/>
-  <circle class="svg-pulse" cx="578" cy="102" r="10" fill="var(--soft)"/>
-  <text x="62" y="304" fill="var(--dim)" font-family="JetBrains Mono, monospace" font-size="11" letter-spacing="1.5">VARIANCE IS THE MEASUREMENT</text>
+  <text x="42" y="48" fill="var(--dim)" font-family="JetBrains Mono, monospace" font-size="12" letter-spacing="1.5">DENSITY / NOT A CDF</text>
+  <path d="M70 270H578M70 270V70" stroke="var(--hair2)" stroke-width="2"/>
+  <path d="M70 270C120 270 142 252 166 214C190 176 202 96 238 96C274 96 286 166 318 202C354 242 410 254 468 262C510 268 540 270 570 270L70 270Z" fill="var(--amber)" opacity=".12"/>
+  <path class="svg-draw" d="M70 270C120 270 142 252 166 214C190 176 202 96 238 96C274 96 286 166 318 202C354 242 410 254 468 262C510 268 540 270 570 270" stroke="var(--amber)" stroke-width="3" fill="none"/>
+  <path d="M430 270V176" stroke="var(--soft)" stroke-width="2" stroke-dasharray="5 8"/>
+  <circle class="svg-pulse" cx="238" cy="96" r="9" fill="var(--amber)"/>
+  <circle class="svg-pulse svg-delay" cx="430" cy="256" r="8" fill="var(--soft)"/>
+  <text x="214" y="78" fill="var(--amber)" font-family="JetBrains Mono, monospace" font-size="11" letter-spacing="1.5">MODE</text>
+  <text x="438" y="164" fill="var(--soft)" font-family="JetBrains Mono, monospace" font-size="10" letter-spacing="1">RISK LINE</text>
+  <text x="450" y="224" fill="var(--dim)" font-family="JetBrains Mono, monospace" font-size="10" letter-spacing="1">LONG TAIL</text>
+  <text x="82" y="92" fill="var(--dim)" font-family="JetBrains Mono, monospace" font-size="10" letter-spacing="1">DENSITY</text>
+  <text x="500" y="304" fill="var(--dim)" font-family="JetBrains Mono, monospace" font-size="10" letter-spacing="1">OUTCOME</text>
+  <text x="70" y="324" fill="var(--dim)" font-family="JetBrains Mono, monospace" font-size="11" letter-spacing="1.5">ASYMMETRIC / REPEATED RUNS</text>
 </svg><span class="visual-badge">ANIMATED SVG</span></a>
   <div class="reference-copy"><span class="kicker">governance 03</span><h3><a href="https://github.com/jasonzheshiou/Multi-Agents_Underwriter/blob/main/Measuring_and_Managing_Output_Uncertainty_in_LLM-Based_Underwriting.md">Managing an LLM through a stochastic lens</a></h3><p>An LLM does not give the same answer twice to the same case. Running the same applicant through it again and again, over a rule engine that never varies, measures that spread — which is the thing you can set a risk appetite against and decide where a human has to stay.</p><div class="card-links"><a href="https://github.com/jasonzheshiou/Multi-Agents_Underwriter">Multi-Agents_Underwriter</a><a href="https://github.com/jasonzheshiou/Multi-Agents_Underwriter/blob/main/Measuring_and_Managing_Output_Uncertainty_in_LLM-Based_Underwriting.md">Measuring and managing output uncertainty</a></div></div>
 </article>
 <article class="reference-card governance-card">
-  <a class="reference-visual visual-link" href="https://github.com/jasonzheshiou/Life_Insurance_Experience_Bench/blob/main/docs/MODEL_AND_HARNESS_EVOLUTION.md" aria-label="Open The coevolution of an LLM and its harness"><svg class="reference-svg" viewBox="0 0 640 360" role="img" aria-label="Animated model and harness rings changing together" focusable="false">
+  <a class="reference-visual visual-link" href="https://github.com/jasonzheshiou/Life_Insurance_Experience_Bench/blob/main/docs/MODEL_AND_HARNESS_EVOLUTION.md" aria-label="Open The coevolution of an LLM and its harness"><svg class="reference-svg" viewBox="0 0 640 360" role="img" aria-label="Animated LLM chip inside a harness with context, tools, guardrails, and two-way updates" focusable="false">
   <rect width="640" height="360" fill="var(--panel2)"/>
   <path d="M0 90H640M0 180H640M0 270H640M160 0V360M320 0V360M480 0V360" stroke="var(--hair)" stroke-width="1" opacity=".55"/>
-  <text x="42" y="48" fill="var(--dim)" font-family="JetBrains Mono, monospace" font-size="12" letter-spacing="1.5">MODEL ↔ HARNESS</text>
-  <circle cx="320" cy="180" r="112" fill="none" stroke="var(--hair2)" stroke-width="2"/>
-  <circle class="svg-orbit" cx="320" cy="180" r="82" fill="none" stroke="var(--amber)" stroke-width="2" stroke-dasharray="8 12"/>
-  <rect x="270" y="130" width="100" height="100" rx="4" fill="var(--panel)" stroke="var(--soft)" stroke-width="2" class="svg-float"/>
-  <circle class="svg-pulse" cx="320" cy="98" r="9" fill="var(--amber)"/>
-  <circle class="svg-pulse svg-delay" cx="402" cy="180" r="9" fill="var(--soft)"/>
-  <text x="270" y="188" fill="var(--ink)" font-family="JetBrains Mono, monospace" font-size="14" letter-spacing="1.5">LLM</text>
-  <text x="42" y="304" fill="var(--dim)" font-family="JetBrains Mono, monospace" font-size="11" letter-spacing="1.5">PROMPTS · TOOLS · CHECKS</text>
+  <text x="42" y="48" fill="var(--dim)" font-family="JetBrains Mono, monospace" font-size="12" letter-spacing="1.5">MODEL ↔ HARNESS / 04</text>
+  <rect x="92" y="70" width="456" height="224" rx="8" fill="none" stroke="var(--hair2)" stroke-width="2"/>
+  <rect x="112" y="88" width="416" height="42" rx="3" fill="var(--panel)" stroke="var(--hair2)" stroke-width="2"/>
+  <text x="132" y="114" fill="var(--soft)" font-family="JetBrains Mono, monospace" font-size="11" letter-spacing="1.5">CONTEXT + PROMPTS</text>
+  <rect x="112" y="142" width="116" height="130" rx="3" fill="var(--panel)" stroke="var(--hair2)" stroke-width="2"/>
+  <text x="126" y="170" fill="var(--soft)" font-family="JetBrains Mono, monospace" font-size="10" letter-spacing="1">TOOLS</text><text x="126" y="192" fill="var(--dim)" font-family="JetBrains Mono, monospace" font-size="9" letter-spacing="1">EXECUTE</text>
+  <rect x="412" y="142" width="116" height="130" rx="3" fill="var(--panel)" stroke="var(--hair2)" stroke-width="2"/>
+  <text x="426" y="170" fill="var(--soft)" font-family="JetBrains Mono, monospace" font-size="10" letter-spacing="1">GUARDRAILS</text><text x="426" y="192" fill="var(--dim)" font-family="JetBrains Mono, monospace" font-size="9" letter-spacing="1">CHECKS</text>
+  <rect x="112" y="254" width="416" height="26" rx="3" fill="var(--panel)" stroke="var(--hair2)" stroke-width="2"/>
+  <text x="132" y="272" fill="var(--dim)" font-family="JetBrains Mono, monospace" font-size="10" letter-spacing="1">ORCHESTRATION + MEMORY</text>
+  <rect x="254" y="154" width="132" height="76" rx="5" fill="var(--panel)" stroke="var(--amber)" stroke-width="2" class="svg-float"/>
+  <text x="282" y="200" fill="var(--ink)" font-family="JetBrains Mono, monospace" font-size="14" letter-spacing="1.5">LLM</text>
+  <path class="svg-flow" d="M228 178H254M386 178H412M254 214H228M412 214H386" stroke="var(--amber)" stroke-width="2" fill="none"/>
+  <path d="M248 172L256 178L248 184ZM406 172L414 178L406 184ZM234 208L226 214L234 220ZM392 208L384 214L392 220Z" fill="var(--amber)"/>
+  <circle class="svg-pulse" cx="241" cy="178" r="7" fill="var(--amber)"/><circle class="svg-pulse svg-delay" cx="399" cy="214" r="7" fill="var(--soft)"/>
+  <text x="42" y="330" fill="var(--dim)" font-family="JetBrains Mono, monospace" font-size="11" letter-spacing="1.5">EACH ROUND UPDATES BOTH SIDES</text>
 </svg><span class="visual-badge">ANIMATED SVG</span></a>
   <div class="reference-copy"><span class="kicker">governance 04</span><h3><a href="https://github.com/jasonzheshiou/Life_Insurance_Experience_Bench/blob/main/docs/MODEL_AND_HARNESS_EVOLUTION.md">The coevolution of an LLM and its harness</a></h3><p>The model is the brain and the harness is its body — the prompts, the tools and the checks wrapped around it. Change the brain and the body has to change too.</p><div class="card-links"><a href="https://github.com/jasonzheshiou/Life_Insurance_Experience_Bench">Life_Insurance_Experience_Bench</a><a href="https://github.com/jasonzheshiou/Life_Insurance_Experience_Bench/blob/main/docs/MODEL_AND_HARNESS_EVOLUTION.md">Model and harness evolution</a></div></div>
 </article></div>
@@ -95,7 +112,7 @@
 
 <section class="band reference-band" id="projects" data-head="Projects">
   <div class="shell">
-    <div class="band-head"><div><p class="kicker">02 · projects</p><h2>Projects</h2></div><p class="section-note">9 cards · content-specific animated diagrams</p></div>
+    <div class="band-head"><div><p class="kicker">02 · projects</p><h2>Projects</h2></div><p class="section-note">8 cards · content-specific animated diagrams</p></div>
     <div class="reference-grid project-grid"><a class="reference-card project-card" href="https://github.com/jasonzheshiou/tektite-engine">
   <div class="reference-visual"><svg class="reference-svg" viewBox="0 0 640 360" role="img" aria-label="Animated directed graph from inputs through calculations to outputs" focusable="false">
   <rect width="640" height="360" fill="var(--panel2)"/>
@@ -111,19 +128,6 @@
   <text x="109" y="280" fill="var(--dim)" font-family="JetBrains Mono, monospace" font-size="11" letter-spacing="1.5">EVERY RESULT TRACEABLE</text>
 </svg><span class="visual-badge">ANIMATED SVG</span></div>
   <div class="reference-copy"><span class="kicker">the engine</span><h3>Tektite Engine — an AI-assisted actuarial engine built for transparency and auditability</h3><p>A directed graph of inputs, calculations and outputs, with AI assistance in clear categories and every result traceable to its evidence.</p></div>
-</a>
-<a class="reference-card project-card" href="https://github.com/jasonzheshiou/actuarial-ai-experience-study">
-  <div class="reference-visual"><svg class="reference-svg" viewBox="0 0 640 360" role="img" aria-label="Animated stacked modules showing a system opened module by module" focusable="false">
-  <rect width="640" height="360" fill="var(--panel2)"/>
-  <path d="M0 90H640M0 180H640M0 270H640M160 0V360M320 0V360M480 0V360" stroke="var(--hair)" stroke-width="1" opacity=".55"/>
-  <text x="42" y="48" fill="var(--dim)" font-family="JetBrains Mono, monospace" font-size="12" letter-spacing="1.5">MODULE BY MODULE / 02</text>
-  <rect x="92" y="92" width="456" height="54" rx="3" fill="var(--panel)" stroke="var(--hair2)" stroke-width="2" class="svg-float"/>
-  <rect x="122" y="158" width="396" height="54" rx="3" fill="var(--panel)" stroke="var(--amber)" stroke-width="2" class="svg-float svg-delay"/>
-  <rect x="152" y="224" width="336" height="54" rx="3" fill="var(--panel)" stroke="var(--hair2)" stroke-width="2" class="svg-float"/>
-  <path class="svg-flow" d="M320 146V158M320 212V224" stroke="var(--amber)" stroke-width="3"/>
-  <text x="116" y="125" fill="var(--soft)" font-family="JetBrains Mono, monospace" font-size="11" letter-spacing="1.5">BOUNDARY</text><text x="146" y="191" fill="var(--amber)" font-family="JetBrains Mono, monospace" font-size="11" letter-spacing="1.5">CHECK</text><text x="176" y="257" fill="var(--soft)" font-family="JetBrains Mono, monospace" font-size="11" letter-spacing="1.5">CONTROL</text>
-</svg><span class="visual-badge">ANIMATED SVG</span></div>
-  <div class="reference-copy"><span class="kicker">the modular design</span><h3>Open the whole system, module by module</h3><p>AI adoption is a journey — transparent, modular, and testable at every step. No AI joined the system until its output could be checked against the record; each part stands alone, and can be replaced alone.</p></div>
 </a>
 <a class="reference-card project-card" href="https://github.com/jasonzheshiou/Life_Insurance_Experience_Bench">
   <div class="reference-visual"><svg class="reference-svg" viewBox="0 0 640 360" role="img" aria-label="Animated sealed benchmark exam with scoring bars" focusable="false">
@@ -240,16 +244,16 @@
   <div class="shell">
     <div class="band-head"><div><p class="kicker">03 · creative</p><h2>Creative</h2></div><p class="section-note">3 supplied films</p></div>
     <div class="reference-grid creative-grid"><article class="reference-card creative-card">
-  <div class="reference-visual"><video controls preload="none" playsinline poster="/assets/reverse-04/imagine-2035.jpg" src="/assets/reverse-04/imagine-2035.mp4" aria-label="IMAGINE 2035 creative video"></video><span class="visual-badge">VIDEO</span></div>
-  <div class="reference-copy"><span class="kicker">creative 01 · 1:40</span><h3>IMAGINE 2035</h3><p>Supplied creative film.</p></div>
+  <div class="reference-visual"><video controls preload="none" playsinline poster="/assets/reverse-04/imagine-2035.jpg" src="/assets/reverse-04/imagine-2035.mp4" aria-label="Actuary in AI age creative video"></video><span class="visual-badge">VIDEO</span></div>
+  <div class="reference-copy"><span class="kicker">creative 01 · 1:40</span><h3>Actuary in AI age</h3></div>
 </article>
 <article class="reference-card creative-card">
-  <div class="reference-visual"><video controls preload="none" playsinline poster="/assets/reverse-04/a9.jpg" src="/assets/reverse-04/a9.mp4" aria-label="A9 creative video"></video><span class="visual-badge">VIDEO</span></div>
-  <div class="reference-copy"><span class="kicker">creative 02 · 1:31</span><h3>A9</h3><p>Supplied creative film.</p></div>
+  <div class="reference-visual"><video controls preload="none" playsinline poster="/assets/reverse-04/a9.jpg" src="/assets/reverse-04/a9.mp4" aria-label="As the Music Grows creative video"></video><span class="visual-badge">VIDEO</span></div>
+  <div class="reference-copy"><span class="kicker">creative 02 · 1:31</span><h3>As the Music Grows</h3></div>
 </article>
 <article class="reference-card creative-card">
-  <div class="reference-visual"><video controls preload="none" playsinline poster="/assets/reverse-04/the-tangle.jpg" src="/assets/reverse-04/the-tangle.mp4" aria-label="The Tangle creative video"></video><span class="visual-badge">VIDEO</span></div>
-  <div class="reference-copy"><span class="kicker">creative 03 · 0:52</span><h3>The Tangle</h3><p>Supplied creative film.</p></div>
+  <div class="reference-visual"><video controls preload="none" playsinline poster="/assets/reverse-04/the-tangle.jpg" src="/assets/reverse-04/the-tangle.mp4" aria-label="Taming the Chaos in the AI Era creative video"></video><span class="visual-badge">VIDEO</span></div>
+  <div class="reference-copy"><span class="kicker">creative 03 · 0:52</span><h3>Taming the Chaos in the AI Era</h3></div>
 </article></div>
   </div>
 </section>
