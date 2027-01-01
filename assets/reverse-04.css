@@ -8,16 +8,24 @@
 .reverse-04 .section-note a { color:var(--amber); text-decoration:none; }
 .reverse-04 .section-note a:hover { text-decoration:underline; text-underline-offset:3px; }
 .reverse-04 .reference-grid { display:grid; gap:1rem; align-items:stretch; }
-.reverse-04 .governance-grid { grid-template-columns:repeat(2,minmax(0,1fr)); }
+.reverse-04 .governance-grid { grid-template-columns:repeat(3,minmax(0,1fr)); }
+.reverse-04 .governance-card:nth-child(1), .reverse-04 .governance-card:nth-child(4) { grid-column:span 2; }
+.reverse-04 .governance-card:nth-child(2), .reverse-04 .governance-card:nth-child(3) { grid-column:span 1; }
 .reverse-04 .project-grid { grid-template-columns:repeat(12,minmax(0,1fr)); }
-.reverse-04 .creative-grid, .reverse-04 .social-grid { grid-template-columns:repeat(3,minmax(0,1fr)); }
+.reverse-04 .creative-grid, .reverse-04 .social-grid { grid-template-columns:repeat(12,minmax(0,1fr)); grid-auto-rows:minmax(220px,auto); }
+.reverse-04 .creative-card:nth-child(1) { grid-column:1/8; grid-row:1/3; }
+.reverse-04 .creative-card:nth-child(2) { grid-column:8/13; grid-row:1; }
+.reverse-04 .creative-card:nth-child(3) { grid-column:8/13; grid-row:2; }
+.reverse-04 .social-card:nth-child(1) { grid-column:1/6; grid-row:1/3; }
+.reverse-04 .social-card:nth-child(2) { grid-column:6/13; grid-row:1; }
+.reverse-04 .social-card:nth-child(3) { grid-column:6/13; grid-row:2; }
 .reverse-04 .project-card:nth-child(1) { grid-column:span 7; }
 .reverse-04 .project-card:nth-child(2) { grid-column:span 5; }
 .reverse-04 .project-card:nth-child(3), .reverse-04 .project-card:nth-child(4), .reverse-04 .project-card:nth-child(5) { grid-column:span 4; }
 .reverse-04 .project-card:nth-child(6), .reverse-04 .project-card:nth-child(7) { grid-column:span 6; }
 .reverse-04 .project-card:nth-child(8) { grid-column:span 5; }
 .reverse-04 .project-card:nth-child(9) { grid-column:span 7; }
-.reverse-04 .reference-card { min-width:0; overflow:hidden; border:1px solid var(--hair2); background:var(--panel); color:var(--prose); text-decoration:none; transition:border-color .18s ease, background .18s ease; }
+.reverse-04 .reference-card { display:flex; flex-direction:column; min-width:0; overflow:hidden; border:1px solid var(--hair2); background:var(--panel); color:var(--prose); text-decoration:none; transition:border-color .18s ease, background .18s ease; }
 .reverse-04 a.reference-card:hover, .reverse-04 .governance-card:hover { border-color:var(--amber); }
 .reverse-04 .reference-visual { position:relative; display:block; width:100%; aspect-ratio:16/9; overflow:hidden; border-bottom:1px solid var(--hair); background:var(--paper); }
 .reverse-04 .reference-visual video, .reverse-04 .reference-visual img, .reverse-04 .reference-visual svg { display:block; width:100%; height:100%; object-fit:cover; }
@@ -47,6 +55,26 @@
 .reverse-04 .social-media span:last-child { color:var(--faint); font-size:9px; }
 .reverse-04 .social-actions { display:flex; justify-content:space-between; gap:.5rem; margin-top:1rem; padding-top:.8rem; border-top:1px solid var(--hair); color:var(--dim); font:400 10px/1.4 "JetBrains Mono",monospace; }
 
+/* Governance: alternating wide and narrow cells, with one horizontal video feature. */
+.reverse-04 .governance-card:nth-child(1) { display:grid; grid-template-columns:1.15fr 1fr; }
+.reverse-04 .governance-card:nth-child(1) .reference-visual { height:100%; min-height:300px; aspect-ratio:auto; border-right:1px solid var(--hair); border-bottom:0; }
+.reverse-04 .governance-card:nth-child(1) .reference-visual video { object-fit:contain; }
+.reverse-04 .governance-card:nth-child(2) .reference-copy, .reverse-04 .governance-card:nth-child(3) .reference-copy { padding:1rem; }
+
+/* Projects: a bento matrix with varied widths and media proportions. */
+.reverse-04 .project-card:nth-child(2) .reference-visual, .reverse-04 .project-card:nth-child(3) .reference-visual, .reverse-04 .project-card:nth-child(8) .reference-visual { aspect-ratio:4/3; }
+.reverse-04 .project-card:nth-child(4) .reference-visual { aspect-ratio:1/1; }
+.reverse-04 .project-card:nth-child(5) .reference-visual { aspect-ratio:16/10; }
+
+/* Creative: one tall film beside two stacked films, rather than three equal columns. */
+.reverse-04 .creative-card .reference-visual { flex:1; min-height:360px; aspect-ratio:auto; }
+.reverse-04 .creative-card .reference-copy { flex:none; }
+.reverse-04 .creative-card:nth-child(2) .reference-visual, .reverse-04 .creative-card:nth-child(3) .reference-visual { flex:none; height:220px; min-height:0; }
+
+/* LinkedIn: a different 5/7 matrix with a tall placeholder and wide post strips. */
+.reverse-04 .social-card .social-media { flex:1; min-height:300px; aspect-ratio:auto; }
+.reverse-04 .social-card:nth-child(2) .social-media, .reverse-04 .social-card:nth-child(3) .social-media { flex:none; height:180px; min-height:0; aspect-ratio:auto; }
+
 /* Small, content-specific SVG movements. Nothing here hides content. */
 .reverse-04 .svg-flow { stroke-dasharray:8 12; animation:reference-flow 2.8s linear infinite; }
 .reverse-04 .svg-pulse { transform-box:fill-box; transform-origin:center; animation:reference-pulse 2.4s ease-in-out infinite; }
@@ -63,9 +91,17 @@
 @keyframes reference-float { 0%,100% { transform:translateY(0); } 50% { transform:translateY(-7px); } }
 
 @media (max-width:1000px) {
+  .reverse-04 .governance-grid { grid-template-columns:repeat(2,minmax(0,1fr)); }
+  .reverse-04 .governance-card:nth-child(n) { grid-column:auto; display:flex; flex-direction:column; }
+  .reverse-04 .governance-card:nth-child(n) .reference-visual { height:auto; min-height:0; aspect-ratio:16/9; border-right:0; border-bottom:1px solid var(--hair); }
   .reverse-04 .project-grid { grid-template-columns:repeat(2,minmax(0,1fr)); }
-  .reverse-04 .project-card:nth-child(n) { grid-column:auto; }
-  .reverse-04 .creative-grid, .reverse-04 .social-grid { grid-template-columns:repeat(2,minmax(0,1fr)); }
+  .reverse-04 .project-card:nth-child(n) { grid-column:auto; display:flex; flex-direction:column; }
+  .reverse-04 .project-card:nth-child(n) .reference-visual { height:auto; min-height:0; aspect-ratio:16/9; border-right:0; border-bottom:1px solid var(--hair); }
+  .reverse-04 .creative-grid, .reverse-04 .social-grid { grid-template-columns:repeat(2,minmax(0,1fr)); grid-auto-rows:auto; }
+  .reverse-04 .creative-card:nth-child(n), .reverse-04 .social-card:nth-child(n) { grid-column:auto; grid-row:auto; }
+  .reverse-04 .creative-card:nth-child(n) .reference-visual { flex:none; height:auto; min-height:0; aspect-ratio:16/9; }
+  .reverse-04 .creative-card:nth-child(n) .reference-copy { flex:1; }
+  .reverse-04 .social-card:nth-child(n) .social-media { flex:none; height:auto; min-height:0; aspect-ratio:4/3; }
 }
 @media (max-width:700px) {
   .reverse-04 .governance-grid, .reverse-04 .project-grid, .reverse-04 .creative-grid, .reverse-04 .social-grid { grid-template-columns:minmax(0,1fr); }
