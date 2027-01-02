@@ -54,14 +54,15 @@
   });
 })();
 
-/* LinkedIn: independent columns remove row-height gaps without changing the source order. */
+/* LinkedIn: four proportional columns reduce embed height without changing the source order. */
 (() => {
   'use strict';
   const grid = document.querySelector('.reverse-04 .linkedin-grid');
   if (!grid || grid.classList.contains('linkedin-masonry')) return;
   const cards = Array.from(grid.children).filter((child) => child.classList.contains('linkedin-card'));
   if (cards.length < 2) return;
-  const columns = [0, 1].map((index) => {
+  const columnCount = 4;
+  const columns = Array.from({ length: columnCount }, (_, index) => {
     const column = document.createElement('div');
     column.className = 'linkedin-column';
     column.dataset.linkedinColumn = String(index + 1);
@@ -69,10 +70,11 @@
   });
   cards.forEach((card, index) => {
     card.style.order = String(index + 1);
-    columns[index % 2].appendChild(card);
+    columns[index % columnCount].appendChild(card);
   });
   columns.forEach((column) => grid.appendChild(column));
   grid.classList.add('linkedin-masonry');
+  grid.dataset.linkedinColumns = String(columnCount);
 })();
 
 /* Section chips: keep the fixed masthead offset and enhance the active anchor. */
