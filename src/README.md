@@ -5,11 +5,12 @@ This folder is **not** the site. Nothing here is served as a page; `robots.txt` 
 
 What lives here now:
 
-    src/layouts/console.html   the console chrome in one place: <head>, theme script, fonts,
-                               site.css + motion.css, the masthead, the footer
     src/nav.json               the masthead list, in the order it should appear
 
-Both are read by the generators, which live one level up in the working copy at `tools/`:
+The console layout is no longer deployed. Its local backup is
+`Github_Web/profile_site_backup/src/layouts/console.html`; `build_posts.py` uses
+that backup when the public source template is absent. The generators live one
+level up in the working copy at `tools/`:
 
     python3 tools/build_posts.py      posts/*.md -> /posts/*.html; Writing/feed/sitemap are maintained separately
     python3 tools/build_archives.py   active published pages -> /archive/console · line · pixel; frozen copies are retained
@@ -28,3 +29,11 @@ post builder no longer writes `writing.html`, `feed.xml`, or `sitemap.xml`.
 `index.html` is deliberately **not** generated: it is the reading edition, written by hand with
 `assets/note.css`. The console layout is for the console edition, which is what posts and the
 data-dense tabs use.
+
+## Retired URL routing
+
+`functions/[[path]].js` and `_routes.json` return 404 only for the Round 23 retired path forms.
+The original `404.html` is retained in the deployment as Cloudflare's internal not-found fallback
+so unknown URLs do not fall back to the homepage. Its own public `/404.html` and `/404` routes are
+blocked by the Function. Do not remove it without replacing that fallback. Guide media remains
+deployed for the unchanged Tektite app.
