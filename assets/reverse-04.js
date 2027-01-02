@@ -74,3 +74,63 @@
   columns.forEach((column) => grid.appendChild(column));
   grid.classList.add('linkedin-masonry');
 })();
+
+/* Section chips: keep the fixed masthead offset and enhance the active anchor. */
+(() => {
+  'use strict';
+  const nav = document.querySelector('.reverse-04 .section-chips');
+  if (!nav) return;
+  const header = document.querySelector('.reverse-04 .nhead');
+  const setMastheadOffset = () => {
+    if (header) document.documentElement.style.setProperty('--masthead-height', `${Math.round(header.getBoundingClientRect().height)}px`);
+  };
+  setMastheadOffset();
+  window.addEventListener('resize', setMastheadOffset, { passive: true });
+  window.addEventListener('load', setMastheadOffset, { once: true });
+
+  const links = Array.from(nav.querySelectorAll('a[href^="#"]'));
+  const sections = links.map((link) => {
+    const section = document.getElementById(link.getAttribute('href').slice(1));
+    return section ? { link, section } : null;
+  }).filter(Boolean);
+  if (!sections.length) return;
+  const scroller = nav.querySelector('.shell');
+
+  const revealActive = (activeLink) => {
+    if (!scroller || scroller.scrollWidth <= scroller.clientWidth) return;
+    const linkRect = activeLink.getBoundingClientRect();
+    const shellRect = scroller.getBoundingClientRect();
+    if (linkRect.left < shellRect.left) scroller.scrollLeft -= shellRect.left - linkRect.left + 8;
+    else if (linkRect.right > shellRect.right) scroller.scrollLeft += linkRect.right - shellRect.right + 8;
+  };
+  const setActive = (id) => {
+    let activeLink = null;
+    links.forEach((link) => {
+      const active = link.getAttribute('href') === `#${id}`;
+      link.classList.toggle('is-active', active);
+      if (active) {
+        link.setAttribute('aria-current', 'location');
+        activeLink = link;
+      } else link.removeAttribute('aria-current');
+    });
+    if (activeLink) revealActive(activeLink);
+  };
+  sections.forEach(({ link, section }) => link.addEventListener('click', () => setActive(section.id)));
+
+  let frame = 0;
+  const update = () => {
+    frame = 0;
+    const marker = nav.getBoundingClientRect().bottom + 100;
+    let current = sections[0].section;
+    sections.forEach(({ section }) => {
+      if (section.getBoundingClientRect().top <= marker) current = section;
+    });
+    setActive(current.id);
+  };
+  const requestUpdate = () => {
+    if (!frame) frame = window.requestAnimationFrame(update);
+  };
+  window.addEventListener('scroll', requestUpdate, { passive: true });
+  window.addEventListener('resize', requestUpdate);
+  update();
+})();

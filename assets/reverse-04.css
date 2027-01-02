@@ -138,3 +138,51 @@ html[data-ed="note"] .reverse-04 .feature-button[aria-pressed="true"]:hover { ba
   .reverse-04 .svg-draw { stroke-dashoffset:0; }
   .reverse-04 .reference-card { transition:none; }
 }
+
+/* Section chips stay below the fixed masthead; anchor links work without JS. */
+.reverse-04 .section-chips {
+  position:fixed;
+  top:var(--masthead-height,58px);
+  left:0;
+  right:0;
+  z-index:5;
+  background:var(--bar);
+  border-bottom:1px solid var(--hair);
+  -webkit-backdrop-filter:blur(7px);
+  backdrop-filter:blur(7px);
+}
+.reverse-04 .section-chips .shell {
+  display:flex;
+  align-items:center;
+  gap:.5rem;
+  overflow-x:auto;
+  padding-top:.55rem;
+  padding-bottom:.55rem;
+  scrollbar-width:none;
+  -webkit-overflow-scrolling:touch;
+}
+.reverse-04 .section-chips .shell::-webkit-scrollbar { display:none; }
+.reverse-04 .section-chips a {
+  flex:0 0 auto;
+  display:inline-flex;
+  align-items:center;
+  min-height:2rem;
+  padding:.35rem .7rem;
+  border:1px solid var(--hair2);
+  border-radius:999px;
+  background:var(--panel);
+  color:var(--dim);
+  text-decoration:none;
+  white-space:nowrap;
+  font:400 11px/1 "JetBrains Mono",monospace;
+}
+.reverse-04 .section-chips a:hover { color:var(--ink); border-color:var(--faint); }
+.reverse-04 .section-chips a.is-active,
+.reverse-04 .section-chips a[aria-current="location"] { background:var(--amber); color:var(--onamber); border-color:var(--amber); }
+.reverse-04 .section-chips a:focus-visible { outline:2px solid var(--amber); outline-offset:2px; }
+.reverse-04 section.band { scroll-margin-top:8rem; }
+@media (max-width:780px) {
+  .reverse-04 .section-chips { top:var(--masthead-height,56px); }
+  .reverse-04 .section-chips .shell { gap:.4rem; }
+  .reverse-04 .section-chips a { font-size:10px; padding:.35rem .6rem; }
+}
