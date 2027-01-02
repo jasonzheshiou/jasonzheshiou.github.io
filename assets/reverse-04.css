@@ -2,9 +2,9 @@
 .reverse-04 .band > .shell { animation:none !important; opacity:1 !important; transform:none !important; }
 @media (min-width:1001px) {
   html[data-ed="note"] .reverse-04 .shell {
-    max-width:90rem;
-    padding-left:clamp(1.1rem,3vw,2rem);
-    padding-right:clamp(1.1rem,3vw,2rem);
+    max-width:110rem;
+    padding-left:clamp(1rem,2vw,1.25rem);
+    padding-right:clamp(1rem,2vw,1.25rem);
   }
 }
 .reverse-04 .reference-band { padding:clamp(3rem,6vw,5.5rem) 0; }
@@ -27,6 +27,9 @@
 .reverse-04 .social-card:nth-child(2) { grid-column:6/13; grid-row:1; }
 .reverse-04 .social-card:nth-child(3) { grid-column:6/13; grid-row:2; }
 .reverse-04 .linkedin-grid { grid-template-columns:repeat(2,minmax(0,1fr)); align-items:start; }
+.reverse-04 .linkedin-grid.linkedin-masonry { display:flex; align-items:flex-start; gap:1rem; }
+.reverse-04 .linkedin-masonry .linkedin-column { display:flex; flex:1 1 0; flex-direction:column; gap:1rem; min-width:0; }
+.reverse-04 .linkedin-masonry .linkedin-card { width:100%; flex:none; }
 .reverse-04 .linkedin-card { min-width:0; overflow:hidden; border:1px solid var(--hair2); background:var(--panel); }
 .reverse-04 .linkedin-embed { display:block; width:100%; height:auto; border:0; background:var(--panel2); }
 .reverse-04 .project-card:nth-child(1) { grid-column:span 7; }
@@ -109,6 +112,8 @@ html[data-ed="note"] .reverse-04 .feature-button[aria-pressed="true"]:hover { ba
 @keyframes reference-float { 0%,100% { transform:translateY(0); } 50% { transform:translateY(-7px); } }
 
 @media (max-width:1000px) {
+  .reverse-04 .linkedin-grid.linkedin-masonry { display:flex; flex-direction:column; gap:1rem; }
+  .reverse-04 .linkedin-masonry .linkedin-column { display:contents; }
   .reverse-04 .linkedin-grid { grid-template-columns:minmax(0,1fr); }
   .reverse-04 .governance-grid { grid-template-columns:repeat(2,minmax(0,1fr)); }
   .reverse-04 .governance-card:nth-child(n) { grid-column:auto; display:flex; flex-direction:column; }

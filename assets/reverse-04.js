@@ -53,3 +53,24 @@
     if (button) button.addEventListener('click', () => setFeatured(card, true));
   });
 })();
+
+/* LinkedIn: independent columns remove row-height gaps without changing the source order. */
+(() => {
+  'use strict';
+  const grid = document.querySelector('.reverse-04 .linkedin-grid');
+  if (!grid || grid.classList.contains('linkedin-masonry')) return;
+  const cards = Array.from(grid.children).filter((child) => child.classList.contains('linkedin-card'));
+  if (cards.length < 2) return;
+  const columns = [0, 1].map((index) => {
+    const column = document.createElement('div');
+    column.className = 'linkedin-column';
+    column.dataset.linkedinColumn = String(index + 1);
+    return column;
+  });
+  cards.forEach((card, index) => {
+    card.style.order = String(index + 1);
+    columns[index % 2].appendChild(card);
+  });
+  columns.forEach((column) => grid.appendChild(column));
+  grid.classList.add('linkedin-masonry');
+})();
