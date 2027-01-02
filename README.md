@@ -6,6 +6,10 @@ Building open-source life insurance AI ecosystems · Strategic Analytic Actuary 
 > the Institute of Actuaries of Australia, publishing the architecture and governance of AI in life
 > insurance as I build it.
 
+## AI agent guide
+
+The [machine-readable site index](https://jasonzheshiou.com/llms.txt) links to clean Markdown summaries of the main pages. It is a convenience for agents, not a replacement for the linked source material.
+
 ---
 
 ## Projects

@@ -1,0 +1,32 @@
+# Jason Ou — AI actuary and life-insurance AI
+
+> Jason Ou (FIAA), Sydney, is a senior data scientist and strategic analytic actuary building open-source life-insurance AI ecosystems, AI agents, and AI governance tools. This index is a curated starting point for agents; read the linked documents for detail.
+
+Base URL: https://jasonzheshiou.com/
+
+### How to use this index
+
+This file is intentionally concise. It does not claim to contain every line of code, every media asset, or every result in the interactive applications. The linked Markdown documents and public repositories provide the detail.
+
+### Evidence and limitations
+
+Numerical claims in the linked material should be read with their stated sample, denominator, and limitations. The site describes design choices and measured studies; it does not promise that AI replaces actuarial judgement.
+
+## Main pages
+
+- [Home, projects, AI governance, and biography](README.md): The home page's clean Markdown source, including project and governance summaries.
+- [Modular actuarial AI stack](stack.md): A deterministic core, independent modules, and human review.
+- [Tektite Engine](tektite-engine.md): Transparent Input–Calculation–Output blocks and an auditable engine.
+- [Experience Investigation](eid-experience-investigation.md): A static summary of the interactive actuarial experience-investigation app.
+
+## Topics and projects
+
+- [AI governance](README.md#ai-governance): Modular design, model/harness coevolution, output uncertainty, and human oversight.
+- [Life-insurance AI projects](README.md#projects): Synthetic data, experience analysis, benchmarking, underwriting, compliance, and tooling.
+- [Multi-Agent Underwriter](https://github.com/jasonzheshiou/Multi-Agents_Underwriter): AI agents around a deterministic underwriting rule engine.
+- [Life Insurance Experience Bench](https://github.com/jasonzheshiou/Life_Insurance_Experience_Bench): A sealed actuarial-experience benchmark.
+
+## External profiles
+
+- [GitHub](https://github.com/jasonzheshiou): Public source code and project documentation.
+- [LinkedIn](https://www.linkedin.com/in/zheshi-jason-ou-8780203a): Professional profile.
