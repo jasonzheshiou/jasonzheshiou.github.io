@@ -1,0 +1,883 @@
+{
+  "date": "2026-12-24",
+  "scope": "AE-only; synthetic workbook is a complexity benchmark, not a parity twin",
+  "run_ids": {
+    "full_run": "run-20261223150614",
+    "final_review": "review-20261223151535",
+    "staged_baseline": "run-20261223171155",
+    "staged_baseline_note": "Byte-identical download-the-baseline upload; 9/9 checks, original shipped hashes, 0 of 50 figures moved."
+  },
+  "workbook": {
+    "file": "benchmarks/ae_excel_process/AE_excel_process.xlsx",
+    "label": "synthetic A/E complexity benchmark",
+    "sha256": "5ac4f215b2c7a2e09c87adfa738e4fadb676f5e437c8630922ad82ae255652bf",
+    "sheets": 40,
+    "formula_cells_counted": 1302223,
+    "numeric_matches_libreoffice_oracle": 2108,
+    "nan_blank_consistent": 280,
+    "failures": 0
+  },
+  "screenshots": [
+    {
+      "step": "00-home",
+      "control_frame": "browser evidence",
+      "state": "captured",
+      "viewport_pixels": [
+        390,
+        858
+      ],
+      "date": "2026-12-24",
+      "run_id": "run-20261223150614; review-20261223151535; run-20261223161004 where applicable",
+      "file": "docs/ae_app_guide/screenshots/00-home.png",
+      "caption": "00 home",
+      "vision_verdict": "pass \u2014 visually inspected with read_image"
+    },
+    {
+      "step": "01-home-desktop",
+      "control_frame": "browser evidence",
+      "state": "captured",
+      "viewport_pixels": [
+        1440,
+        1014
+      ],
+      "date": "2026-12-24",
+      "run_id": "run-20261223150614; review-20261223151535; run-20261223161004 where applicable",
+      "file": "docs/ae_app_guide/screenshots/01-home-desktop.png",
+      "caption": "01 home desktop",
+      "vision_verdict": "pass \u2014 visually inspected with read_image"
+    },
+    {
+      "step": "02-inputs-desktop",
+      "control_frame": "browser evidence",
+      "state": "captured",
+      "viewport_pixels": [
+        1440,
+        1284
+      ],
+      "date": "2026-12-24",
+      "run_id": "run-20261223150614; review-20261223151535; run-20261223161004 where applicable",
+      "file": "docs/ae_app_guide/screenshots/02-inputs-desktop.png",
+      "caption": "02 inputs desktop",
+      "vision_verdict": "pass \u2014 visually inspected with read_image"
+    },
+    {
+      "step": "03-inputs-bottom",
+      "control_frame": "browser evidence",
+      "state": "captured",
+      "viewport_pixels": [
+        1440,
+        1000
+      ],
+      "date": "2026-12-24",
+      "run_id": "run-20261223150614; review-20261223151535; run-20261223161004 where applicable",
+      "file": "docs/ae_app_guide/screenshots/03-inputs-bottom.png",
+      "caption": "03 inputs bottom",
+      "vision_verdict": "pass \u2014 visually inspected with read_image"
+    },
+    {
+      "step": "04-assumptions-desktop",
+      "control_frame": "browser evidence",
+      "state": "captured",
+      "viewport_pixels": [
+        1440,
+        1358
+      ],
+      "date": "2026-12-24",
+      "run_id": "run-20261223150614; review-20261223151535; run-20261223161004 where applicable",
+      "file": "docs/ae_app_guide/screenshots/04-assumptions-desktop.png",
+      "caption": "04 assumptions desktop",
+      "vision_verdict": "pass \u2014 visually inspected with read_image"
+    },
+    {
+      "step": "05-findings-empty",
+      "control_frame": "browser evidence",
+      "state": "captured",
+      "viewport_pixels": [
+        1440,
+        1076
+      ],
+      "date": "2026-12-24",
+      "run_id": "run-20261223150614; review-20261223151535; run-20261223161004 where applicable",
+      "file": "docs/ae_app_guide/screenshots/05-findings-empty.png",
+      "caption": "05 findings empty",
+      "vision_verdict": "pass \u2014 visually inspected with read_image"
+    },
+    {
+      "step": "06-pivot-empty",
+      "control_frame": "browser evidence",
+      "state": "captured",
+      "viewport_pixels": [
+        1440,
+        1076
+      ],
+      "date": "2026-12-24",
+      "run_id": "run-20261223150614; review-20261223151535; run-20261223161004 where applicable",
+      "file": "docs/ae_app_guide/screenshots/06-pivot-empty.png",
+      "caption": "06 pivot empty",
+      "vision_verdict": "pass \u2014 visually inspected with read_image"
+    },
+    {
+      "step": "07-output-empty",
+      "control_frame": "browser evidence",
+      "state": "captured",
+      "viewport_pixels": [
+        1440,
+        1076
+      ],
+      "date": "2026-12-24",
+      "run_id": "run-20261223150614; review-20261223151535; run-20261223161004 where applicable",
+      "file": "docs/ae_app_guide/screenshots/07-output-empty.png",
+      "caption": "07 output empty",
+      "vision_verdict": "pass \u2014 visually inspected with read_image"
+    },
+    {
+      "step": "08-signoff-empty",
+      "control_frame": "browser evidence",
+      "state": "captured",
+      "viewport_pixels": [
+        1440,
+        1076
+      ],
+      "date": "2026-12-24",
+      "run_id": "run-20261223150614; review-20261223151535; run-20261223161004 where applicable",
+      "file": "docs/ae_app_guide/screenshots/08-signoff-empty.png",
+      "caption": "08 signoff empty",
+      "vision_verdict": "pass \u2014 visually inspected with read_image"
+    },
+    {
+      "step": "09-run-before",
+      "control_frame": "browser evidence",
+      "state": "captured",
+      "viewport_pixels": [
+        1440,
+        2439
+      ],
+      "date": "2026-12-24",
+      "run_id": "run-20261223150614; review-20261223151535; run-20261223161004 where applicable",
+      "file": "docs/ae_app_guide/screenshots/09-run-before.png",
+      "caption": "09 run before",
+      "vision_verdict": "issue found before fix \u2014 stale workbook help text; corrected in latest build"
+    },
+    {
+      "step": "10-output-saved-run",
+      "control_frame": "browser evidence",
+      "state": "captured",
+      "viewport_pixels": [
+        1440,
+        1134
+      ],
+      "date": "2026-12-24",
+      "run_id": "run-20261223150614; review-20261223151535; run-20261223161004 where applicable",
+      "file": "docs/ae_app_guide/screenshots/10-output-saved-run.png",
+      "caption": "10 output saved run",
+      "vision_verdict": "issue found before fix \u2014 heading showed \u201cthis frame\u201d; corrected in latest build"
+    },
+    {
+      "step": "11-run-complete",
+      "control_frame": "browser evidence",
+      "state": "captured",
+      "viewport_pixels": [
+        1440,
+        1000
+      ],
+      "date": "2026-12-24",
+      "run_id": "run-20261223150614; review-20261223151535; run-20261223161004 where applicable",
+      "file": "docs/ae_app_guide/screenshots/11-run-complete.png",
+      "caption": "11 run complete",
+      "vision_verdict": "pass \u2014 visually inspected with read_image"
+    },
+    {
+      "step": "12-findings-run",
+      "control_frame": "browser evidence",
+      "state": "captured",
+      "viewport_pixels": [
+        1440,
+        1076
+      ],
+      "date": "2026-12-24",
+      "run_id": "run-20261223150614; review-20261223151535; run-20261223161004 where applicable",
+      "file": "docs/ae_app_guide/screenshots/12-findings-run.png",
+      "caption": "12 findings run",
+      "vision_verdict": "pass \u2014 visually inspected with read_image"
+    },
+    {
+      "step": "13-pivot-run",
+      "control_frame": "browser evidence",
+      "state": "captured",
+      "viewport_pixels": [
+        1440,
+        1867
+      ],
+      "date": "2026-12-24",
+      "run_id": "run-20261223150614; review-20261223151535; run-20261223161004 where applicable",
+      "file": "docs/ae_app_guide/screenshots/13-pivot-run.png",
+      "caption": "13 pivot run",
+      "vision_verdict": "issue found before fix \u2014 heading showed \u201cthis frame\u201d; corrected in latest build"
+    },
+    {
+      "step": "14-output-live-save",
+      "control_frame": "browser evidence",
+      "state": "captured",
+      "viewport_pixels": [
+        1440,
+        1076
+      ],
+      "date": "2026-12-24",
+      "run_id": "run-20261223150614; review-20261223151535; run-20261223161004 where applicable",
+      "file": "docs/ae_app_guide/screenshots/14-output-live-save.png",
+      "caption": "14 output live save",
+      "vision_verdict": "issue found before fix \u2014 heading showed \u201cthis frame\u201d; corrected in latest build"
+    },
+    {
+      "step": "15-output-live-save-fixed",
+      "control_frame": "browser evidence",
+      "state": "captured",
+      "viewport_pixels": [
+        1440,
+        1076
+      ],
+      "date": "2026-12-24",
+      "run_id": "run-20261223150614; review-20261223151535; run-20261223161004 where applicable",
+      "file": "docs/ae_app_guide/screenshots/15-output-live-save-fixed.png",
+      "caption": "15 output live save fixed",
+      "vision_verdict": "issue found before fix \u2014 heading showed \u201cthis frame\u201d; corrected in latest build"
+    },
+    {
+      "step": "16-output-comments",
+      "control_frame": "browser evidence",
+      "state": "captured",
+      "viewport_pixels": [
+        1440,
+        1076
+      ],
+      "date": "2026-12-24",
+      "run_id": "run-20261223150614; review-20261223151535; run-20261223161004 where applicable",
+      "file": "docs/ae_app_guide/screenshots/16-output-comments.png",
+      "caption": "16 output comments",
+      "vision_verdict": "issue found before fix \u2014 heading showed \u201cthis frame\u201d; corrected in latest build"
+    },
+    {
+      "step": "17-output-review-saved",
+      "control_frame": "browser evidence",
+      "state": "captured",
+      "viewport_pixels": [
+        1440,
+        1076
+      ],
+      "date": "2026-12-24",
+      "run_id": "run-20261223150614; review-20261223151535; run-20261223161004 where applicable",
+      "file": "docs/ae_app_guide/screenshots/17-output-review-saved.png",
+      "caption": "17 output review saved",
+      "vision_verdict": "issue found before fix \u2014 heading showed \u201cthis frame\u201d; corrected in latest build"
+    },
+    {
+      "step": "18-pivot-three-graphs",
+      "control_frame": "browser evidence",
+      "state": "captured",
+      "viewport_pixels": [
+        1440,
+        2146
+      ],
+      "date": "2026-12-24",
+      "run_id": "run-20261223150614; review-20261223151535; run-20261223161004 where applicable",
+      "file": "docs/ae_app_guide/screenshots/18-pivot-three-graphs.png",
+      "caption": "18 pivot three graphs",
+      "vision_verdict": "issue found before fix \u2014 heading showed \u201cthis frame\u201d; graphs themselves verified"
+    },
+    {
+      "step": "19-output-final-review",
+      "control_frame": "browser evidence",
+      "state": "captured",
+      "viewport_pixels": [
+        1440,
+        1076
+      ],
+      "date": "2026-12-24",
+      "run_id": "run-20261223150614; review-20261223151535; run-20261223161004 where applicable",
+      "file": "docs/ae_app_guide/screenshots/19-output-final-review.png",
+      "caption": "19 output final review",
+      "vision_verdict": "issue found before fix \u2014 heading showed \u201cthis frame\u201d; review save verified"
+    },
+    {
+      "step": "20-output-reopened-review",
+      "control_frame": "browser evidence",
+      "state": "captured",
+      "viewport_pixels": [
+        1440,
+        1134
+      ],
+      "date": "2026-12-24",
+      "run_id": "run-20261223150614; review-20261223151535; run-20261223161004 where applicable",
+      "file": "docs/ae_app_guide/screenshots/20-output-reopened-review.png",
+      "caption": "20 output reopened review",
+      "vision_verdict": "issue found before fix \u2014 heading showed \u201cthis frame\u201d; reopen verified"
+    },
+    {
+      "step": "21-output-graph-reopened",
+      "control_frame": "browser evidence",
+      "state": "captured",
+      "viewport_pixels": [
+        1440,
+        1357
+      ],
+      "date": "2026-12-24",
+      "run_id": "run-20261223150614; review-20261223151535; run-20261223161004 where applicable",
+      "file": "docs/ae_app_guide/screenshots/21-output-graph-reopened.png",
+      "caption": "21 output graph reopened",
+      "vision_verdict": "issue found before fix \u2014 heading showed \u201cthis frame\u201d; saved graph verified"
+    },
+    {
+      "step": "22-signoff-run",
+      "control_frame": "browser evidence",
+      "state": "captured",
+      "viewport_pixels": [
+        1440,
+        2477
+      ],
+      "date": "2026-12-24",
+      "run_id": "run-20261223150614; review-20261223151535; run-20261223161004 where applicable",
+      "file": "docs/ae_app_guide/screenshots/22-signoff-run.png",
+      "caption": "22 signoff run",
+      "vision_verdict": "pass \u2014 visually inspected with read_image"
+    },
+    {
+      "step": "23-inference-run",
+      "control_frame": "browser evidence",
+      "state": "captured",
+      "viewport_pixels": [
+        1440,
+        1424
+      ],
+      "date": "2026-12-24",
+      "run_id": "run-20261223150614; review-20261223151535; run-20261223161004 where applicable",
+      "file": "docs/ae_app_guide/screenshots/23-inference-run.png",
+      "caption": "23 inference run",
+      "vision_verdict": "pass \u2014 visually inspected with read_image"
+    },
+    {
+      "step": "24-ai-frame",
+      "control_frame": "browser evidence",
+      "state": "captured",
+      "viewport_pixels": [
+        1440,
+        1203
+      ],
+      "date": "2026-12-24",
+      "run_id": "run-20261223150614; review-20261223151535; run-20261223161004 where applicable",
+      "file": "docs/ae_app_guide/screenshots/24-ai-frame.png",
+      "caption": "24 ai frame",
+      "vision_verdict": "pass \u2014 visually inspected with read_image"
+    },
+    {
+      "step": "25-ai-assistant",
+      "control_frame": "browser evidence",
+      "state": "captured",
+      "viewport_pixels": [
+        1440,
+        1000
+      ],
+      "date": "2026-12-24",
+      "run_id": "run-20261223150614; review-20261223151535; run-20261223161004 where applicable",
+      "file": "docs/ae_app_guide/screenshots/25-ai-assistant.png",
+      "caption": "25 ai assistant",
+      "vision_verdict": "pass \u2014 visually inspected with read_image"
+    },
+    {
+      "step": "27-assistant-coding",
+      "control_frame": "browser evidence",
+      "state": "captured",
+      "viewport_pixels": [
+        1440,
+        1000
+      ],
+      "date": "2026-12-24",
+      "run_id": "run-20261223150614; review-20261223151535; run-20261223161004 where applicable",
+      "file": "docs/ae_app_guide/screenshots/27-assistant-coding.png",
+      "caption": "27 assistant coding",
+      "vision_verdict": "pass \u2014 visually inspected with read_image"
+    },
+    {
+      "step": "28-assistant-answer",
+      "control_frame": "browser evidence",
+      "state": "captured",
+      "viewport_pixels": [
+        1440,
+        1000
+      ],
+      "date": "2026-12-24",
+      "run_id": "run-20261223150614; review-20261223151535; run-20261223161004 where applicable",
+      "file": "docs/ae_app_guide/screenshots/28-assistant-answer.png",
+      "caption": "28 assistant answer",
+      "vision_verdict": "pass \u2014 visually inspected with read_image"
+    },
+    {
+      "step": "29-engine-control",
+      "control_frame": "browser evidence",
+      "state": "captured",
+      "viewport_pixels": [
+        1440,
+        6058
+      ],
+      "date": "2026-12-24",
+      "run_id": "run-20261223150614; review-20261223151535; run-20261223161004 where applicable",
+      "file": "docs/ae_app_guide/screenshots/29-engine-control.png",
+      "caption": "29 engine control",
+      "vision_verdict": "pass \u2014 visually inspected with read_image"
+    },
+    {
+      "step": "30-engine-card-aye-year",
+      "control_frame": "browser evidence",
+      "state": "captured",
+      "viewport_pixels": [
+        1440,
+        1000
+      ],
+      "date": "2026-12-24",
+      "run_id": "run-20261223150614; review-20261223151535; run-20261223161004 where applicable",
+      "file": "docs/ae_app_guide/screenshots/30-engine-card-aye-year.png",
+      "caption": "30 engine card aye year",
+      "vision_verdict": "pass \u2014 visually inspected with read_image"
+    },
+    {
+      "step": "31-engine-card-source",
+      "control_frame": "browser evidence",
+      "state": "captured",
+      "viewport_pixels": [
+        1440,
+        1000
+      ],
+      "date": "2026-12-24",
+      "run_id": "run-20261223150614; review-20261223151535; run-20261223161004 where applicable",
+      "file": "docs/ae_app_guide/screenshots/31-engine-card-source.png",
+      "caption": "31 engine card source",
+      "vision_verdict": "pass \u2014 visually inspected with read_image"
+    },
+    {
+      "step": "32-engine-headline-source",
+      "control_frame": "browser evidence",
+      "state": "captured",
+      "viewport_pixels": [
+        1440,
+        1000
+      ],
+      "date": "2026-12-24",
+      "run_id": "run-20261223150614; review-20261223151535; run-20261223161004 where applicable",
+      "file": "docs/ae_app_guide/screenshots/32-engine-headline-source.png",
+      "caption": "32 engine headline source",
+      "vision_verdict": "pass \u2014 visually inspected with read_image"
+    },
+    {
+      "step": "33-engine-headline-full",
+      "control_frame": "browser evidence",
+      "state": "captured",
+      "viewport_pixels": [
+        1440,
+        1200
+      ],
+      "date": "2026-12-24",
+      "run_id": "run-20261223150614; review-20261223151535; run-20261223161004 where applicable",
+      "file": "docs/ae_app_guide/screenshots/33-engine-headline-full.png",
+      "caption": "33 engine headline full",
+      "vision_verdict": "pass \u2014 visually inspected with read_image"
+    },
+    {
+      "step": "34-calculation",
+      "control_frame": "browser evidence",
+      "state": "captured",
+      "viewport_pixels": [
+        1440,
+        1314
+      ],
+      "date": "2026-12-24",
+      "run_id": "run-20261223150614; review-20261223151535; run-20261223161004 where applicable",
+      "file": "docs/ae_app_guide/screenshots/34-calculation.png",
+      "caption": "34 calculation",
+      "vision_verdict": "expected invalid-key fallback \u2014 calculation is not a registry key; correct key is engine"
+    },
+    {
+      "step": "35-calculation-frame",
+      "control_frame": "browser evidence",
+      "state": "captured",
+      "viewport_pixels": [
+        1440,
+        1314
+      ],
+      "date": "2026-12-24",
+      "run_id": "run-20261223150614; review-20261223151535; run-20261223161004 where applicable",
+      "file": "docs/ae_app_guide/screenshots/35-calculation-frame.png",
+      "caption": "35 calculation frame",
+      "vision_verdict": "expected invalid-key fallback \u2014 calc is not a registry key; correct key is engine"
+    },
+    {
+      "step": "36-calculation-engine",
+      "control_frame": "browser evidence",
+      "state": "captured",
+      "viewport_pixels": [
+        1440,
+        6195
+      ],
+      "date": "2026-12-24",
+      "run_id": "run-20261223150614; review-20261223151535; run-20261223161004 where applicable",
+      "file": "docs/ae_app_guide/screenshots/36-calculation-engine.png",
+      "caption": "36 calculation engine",
+      "vision_verdict": "pass \u2014 visually inspected with read_image"
+    },
+    {
+      "step": "37-inputs-all-loaded",
+      "control_frame": "browser evidence",
+      "state": "captured",
+      "viewport_pixels": [
+        1440,
+        1490
+      ],
+      "date": "2026-12-24",
+      "run_id": "run-20261223150614; review-20261223151535; run-20261223161004 where applicable",
+      "file": "docs/ae_app_guide/screenshots/37-inputs-all-loaded.png",
+      "caption": "37 inputs all loaded",
+      "vision_verdict": "pass \u2014 visually inspected with read_image"
+    },
+    {
+      "step": "38-inputs-run-refused",
+      "control_frame": "browser evidence",
+      "state": "captured",
+      "viewport_pixels": [
+        1440,
+        1200
+      ],
+      "date": "2026-12-24",
+      "run_id": "run-20261223150614; review-20261223151535; run-20261223161004 where applicable",
+      "file": "docs/ae_app_guide/screenshots/38-inputs-run-refused.png",
+      "caption": "38 inputs run refused",
+      "vision_verdict": "pass \u2014 expected engine refusal captured with exact unknown-input message"
+    },
+    {
+      "step": "39-assumptions-all-loaded",
+      "control_frame": "browser evidence",
+      "state": "captured",
+      "viewport_pixels": [
+        1440,
+        2874
+      ],
+      "date": "2026-12-24",
+      "run_id": "run-20261223150614; review-20261223151535; run-20261223161004 where applicable",
+      "file": "docs/ae_app_guide/screenshots/39-assumptions-all-loaded.png",
+      "caption": "39 assumptions all loaded",
+      "vision_verdict": "pass \u2014 visually inspected with read_image"
+    },
+    {
+      "step": "40-assumption-bad-file",
+      "control_frame": "browser evidence",
+      "state": "captured",
+      "viewport_pixels": [
+        1440,
+        1200
+      ],
+      "date": "2026-12-24",
+      "run_id": "run-20261223150614; review-20261223151535; run-20261223161004 where applicable",
+      "file": "docs/ae_app_guide/screenshots/40-assumption-bad-file.png",
+      "caption": "40 assumption bad file",
+      "vision_verdict": "pass \u2014 expected bad-file refusal captured with exact missing-column message"
+    },
+    {
+      "step": "41-assumptions-staged-run",
+      "control_frame": "browser evidence",
+      "state": "captured",
+      "viewport_pixels": [
+        1440,
+        1200
+      ],
+      "date": "2026-12-24",
+      "run_id": "run-20261223150614; review-20261223151535; run-20261223161004 where applicable",
+      "file": "docs/ae_app_guide/screenshots/41-assumptions-staged-run.png",
+      "caption": "41 assumptions staged run",
+      "vision_verdict": "issue found before fix \u2014 sha undefined; corrected in 43"
+    },
+    {
+      "step": "42-workbook-evidence",
+      "control_frame": "browser evidence",
+      "state": "captured",
+      "viewport_pixels": [
+        2508,
+        2417
+      ],
+      "date": "2026-12-24",
+      "run_id": "run-20261223150614; review-20261223151535; run-20261223161004 where applicable",
+      "file": "docs/ae_app_guide/screenshots/42-workbook-evidence.png",
+      "caption": "42 workbook evidence",
+      "vision_verdict": "pass \u2014 visually inspected with read_image"
+    },
+    {
+      "step": "43-assumptions-staged-run-fixed",
+      "control_frame": "browser evidence",
+      "state": "captured",
+      "viewport_pixels": [
+        1440,
+        1200
+      ],
+      "date": "2026-12-24",
+      "run_id": "run-20261223150614; review-20261223151535; run-20261223161004 where applicable",
+      "file": "docs/ae_app_guide/screenshots/43-assumptions-staged-run-fixed.png",
+      "caption": "43 assumptions staged run fixed",
+      "vision_verdict": "pass \u2014 visually inspected with read_image"
+    },
+    {
+      "step": "44-assumptions-corrected",
+      "control_frame": "browser evidence",
+      "state": "captured",
+      "viewport_pixels": [
+        1440,
+        2741
+      ],
+      "date": "2026-12-24",
+      "run_id": "run-20261223150614; review-20261223151535; run-20261223161004 where applicable",
+      "file": "docs/ae_app_guide/screenshots/44-assumptions-corrected.png",
+      "caption": "44 assumptions corrected",
+      "vision_verdict": "pass \u2014 visually inspected with read_image"
+    },
+    {
+      "step": "45-phone-front",
+      "control_frame": "browser evidence",
+      "state": "captured",
+      "viewport_pixels": [
+        390,
+        872
+      ],
+      "date": "2026-12-24",
+      "run_id": "run-20261223150614; review-20261223151535; run-20261223161004 where applicable",
+      "file": "docs/ae_app_guide/screenshots/45-phone-front.png",
+      "caption": "45 phone front",
+      "vision_verdict": "issue found before fix \u2014 assistant pill covered link; corrected in 46"
+    },
+    {
+      "step": "46-phone-front-fixed",
+      "control_frame": "browser evidence",
+      "state": "captured",
+      "viewport_pixels": [
+        390,
+        900
+      ],
+      "date": "2026-12-24",
+      "run_id": "run-20261223150614; review-20261223151535; run-20261223161004 where applicable",
+      "file": "docs/ae_app_guide/screenshots/46-phone-front-fixed.png",
+      "caption": "46 phone front fixed",
+      "vision_verdict": "pass \u2014 visually inspected with read_image"
+    },
+    {
+      "step": "47-output-heading-fixed",
+      "control_frame": "browser proof",
+      "state": "captured",
+      "viewport_pixels": [
+        390,
+        1081
+      ],
+      "date": "2026-12-24",
+      "run_id": "run-20261223171155 where applicable",
+      "file": "docs/ae_app_guide/screenshots/47-output-heading-fixed.png",
+      "caption": "Output heading now uses the engine-published name.",
+      "vision_verdict": "pass \u2014 visually inspected with read_image"
+    },
+    {
+      "step": "48-pivot-heading-fixed",
+      "control_frame": "browser proof",
+      "state": "captured",
+      "viewport_pixels": [
+        390,
+        3485
+      ],
+      "date": "2026-12-24",
+      "run_id": "run-20261223171155 where applicable",
+      "file": "docs/ae_app_guide/screenshots/48-pivot-heading-fixed.png",
+      "caption": "Pivot bench heading now uses the engine-published name.",
+      "vision_verdict": "pass \u2014 visually inspected with read_image"
+    },
+    {
+      "step": "49-phone-guide-door",
+      "control_frame": "browser proof",
+      "state": "captured",
+      "viewport_pixels": [
+        390,
+        1022
+      ],
+      "date": "2026-12-24",
+      "run_id": "run-20261223171155 where applicable",
+      "file": "docs/ae_app_guide/screenshots/49-phone-guide-door.png",
+      "caption": "Front door opens the real human guide; the assistant no longer covers it.",
+      "vision_verdict": "pass \u2014 visually inspected with read_image"
+    },
+    {
+      "step": "50-assumptions-byte-identical-run",
+      "control_frame": "browser proof",
+      "state": "captured",
+      "viewport_pixels": [
+        390,
+        4484
+      ],
+      "date": "2026-12-24",
+      "run_id": "run-20261223171155 where applicable",
+      "file": "docs/ae_app_guide/screenshots/50-assumptions-byte-identical-run.png",
+      "caption": "Byte-identical baseline upload: 9/9 checks passed, original hashes, 0 of 50 figures moved; run-20261223171155.",
+      "vision_verdict": "pass \u2014 visually inspected with read_image"
+    }
+  ],
+  "video_shots": [
+    {
+      "act": 1,
+      "start": 0,
+      "end": 15,
+      "caption": "synthetic A/E complexity benchmark",
+      "sourceAssets": [
+        "42-workbook-evidence.png",
+        "workbook sheet inventory crop",
+        "workbook formula samples crop"
+      ],
+      "vision_verdict": "passed frames 2, 8, 14.9"
+    },
+    {
+      "act": 2,
+      "start": 15,
+      "end": 41,
+      "caption": "card \u2192 Python source \u2192 exported bundle \u2192 live UI",
+      "sourceAssets": [
+        "29-engine-control.png",
+        "32-engine-headline-source.png",
+        "33-engine-headline-full.png",
+        "30-engine-card-aye-year.png",
+        "31-engine-card-source.png",
+        "36-calculation-engine.png"
+      ],
+      "vision_verdict": "passed frames 15.1, 18, 22, 27, 30, 33, 38, 40.9; corrected code caption"
+    },
+    {
+      "act": 3,
+      "start": 41,
+      "end": 54,
+      "caption": "controlled update; 9/9 checks; 0 of 50 figures moved",
+      "sourceAssets": [
+        "43-assumptions-staged-run-fixed.png"
+      ],
+      "vision_verdict": "passed frames 41.1, 44, 47, 53"
+    }
+  ],
+  "limitations": [
+    "Inputs roles are hashed but refused by staged_run as unknown inputs.",
+    "EID published A/E frames label says 7 csv while 13 CSVs are hashed.",
+    "A/E-by-year figure card declares 0 precedents/dependents in its GraphView.",
+    "Some older records return 404 for /api/inputs when no input bytes were kept."
+  ],
+  "offline_verification": {
+    "method": "headless Chromium file:// render; Playwright file protocol blocked",
+    "desktop": "docs/ae_app_guide/guide-desktop.png",
+    "phone": "docs/ae_app_guide/guide-phone.png",
+    "vision_verdict": "pass \u2014 embedded images and readable layout verified at 1440x1200 and 390x858"
+  },
+  "video": {
+    "projectId": "94d83dcc-2f65-4857-a489-ca301487a823",
+    "projectTitle": "AE Engine \u2014 Evidence to Export",
+    "versionId": "5e3b15ae-0ae8-460b-ba82-4ea419a2d08e",
+    "versionNumber": 25,
+    "revision": "6a7f0d5fcd581da3bd9c0e45c7ecd63da8906f21606002ac09a74499e812dc2e",
+    "workId": "c39ae8ec-d81a-4e81-8e25-f8dc5333bb56",
+    "exportJobId": "ae570878-7fb6-4cda-8008-5ad1a8f195f5",
+    "file": "docs/ae_app_guide/engine-promotion.mp4",
+    "status": "completed",
+    "expected": {
+      "width": 1920,
+      "height": 1080,
+      "fps": 30,
+      "durationSeconds": 60,
+      "audio": "required",
+      "subtitles": "English mov_text plus SRT and WebVTT sidecars"
+    },
+    "actual": {
+      "durationSeconds": 60,
+      "sizeBytes": 5371097,
+      "sha256": "bec8df7525f7d7b6443d7d626500a344164c73de955d3123c80dbf26e34cdceb"
+    },
+    "voiceover": {
+      "language": "English",
+      "source": "docs/ae_app_guide/voice/ae-promotion-narration.wav; eight new AE-specific takes generated on nucbox-ops with voice-ref/r10-e3.wav",
+      "sourceDurationSeconds": 59.92,
+      "edit": "eight new AE-specific narration takes assembled on a 60-second picture timeline; no speed change",
+      "importedAssetId": "d6c4fffd-8b85-4b0b-b701-f5cbd952e59e",
+      "measured": {
+        "meanVolumeDb": -20.2,
+        "maxVolumeDb": -1.3,
+        "note": "ffmpeg volumedetect on final MP4; measured, not heard"
+      }
+    },
+    "subtitles": {
+      "srt": "docs/ae_app_guide/engine-promotion-en.srt",
+      "vtt": "docs/ae_app_guide/engine-promotion-en.vtt",
+      "embeddedStream": {
+        "codec": "mov_text",
+        "language": "eng",
+        "durationSeconds": 56.72
+      },
+      "cueCount": 18,
+      "lastCueEndSeconds": 56.72,
+      "timingAndTextMatchSource": true,
+      "delivery": "toggleable; not burned over evidence"
+    },
+    "technicalVerification": {
+      "status": "passed",
+      "openMotionExport": "passed: h264/yuv420p, 1920x1080, 30/1 fps, AAC audio required, 60s, 1800 frames full decode, seek 0/30/59.966667, unchanged file identity",
+      "finalMux": "full decode passed; video stream MD5 eff082eda9331b747f12428059b55d56 and audio stream MD5 decebada1986260282eb2faaf118e14b are identical to the OpenMotion export",
+      "ffprobe": "docs/ae_app_guide/video-ffprobe.json"
+    },
+    "vision": {
+      "status": "passed",
+      "frames": [
+        0,
+        8.5,
+        19.5,
+        28.5,
+        34.5,
+        39,
+        46,
+        53.5,
+        55,
+        59
+      ],
+      "notes": "read_image inspected actual exported frames at every scene cut and settled scene, plus per-act review sheets and phone-width sheet; no burned subtitles in the MP4."
+    },
+    "playback": {
+      "status": "passed",
+      "player": "Chromium video element via loopback review page and browser blob for byte-range seeking",
+      "unmutedPlayback": true,
+      "seekSeconds": 55,
+      "subtitleCues": 18,
+      "activeCueAt55Seconds": "The engine that proves its own numbers.",
+      "subtitleToggle": "showing -> hidden -> showing",
+      "screenshot": "docs/ae_app_guide/playback-review.png",
+      "note": "Audio measured and playback state verified; not an owner by-ear audition."
+    },
+    "editableCurrentVersionId": "5e3b15ae-0ae8-460b-ba82-4ea419a2d08e",
+    "editableCurrentVersionNumber": 25,
+    "editableRevision": "6a7f0d5fcd581da3bd9c0e45c7ecd63da8906f21606002ac09a74499e812dc2e",
+    "nativePreview": {
+      "status": "hidden_pending_host_presentation",
+      "previewUrl": "http://localhost:4173/?session=de43ce17-b7b9-43aa-b677-745f334e44a0&project=94d83dcc-2f65-4857-a489-ca301487a823&embed=1#project/94d83dcc-2f65-4857-a489-ca301487a823",
+      "automationBrowserVerified": true,
+      "screenshot": "docs/ae_app_guide/studio-preview-v25.png",
+      "note": "Automation Chromium shows v25 with a 01:00 timeline and new narration waveform. Native right-panel presentation was requested but is unavailable in this host; native editor delivery is not claimed."
+    },
+    "previousSilent": {
+      "file": "docs/ae_app_guide/engine-promotion-silent.mp4",
+      "versionId": "6f0f9df4-f73a-4ccb-bf21-cdee1ef5d900",
+      "exportJobId": "dce26b16-d1ca-40c6-8538-94ef0ee00053",
+      "sha256": "2d4bc5b179fce4ae99cb6ca672418630163c90dd8ce6d0956c547254620842b2"
+    },
+    "previousVersion": {
+      "versionId": "e1000e5f-ecf4-4104-9a95-d94691f320a2",
+      "versionNumber": 17,
+      "revision": "8a4e6810942c44ee63074acdb6c410944bdfb10663891a6f48b38640c610f1bc",
+      "backup": "docs/ae_app_guide/engine-promotion-v17-backup.mp4",
+      "backupSha256": "0cb720e7feb9792c80604e4dcd1dd09bdb117a28f46735039060e03db4ecc7b6"
+    },
+    "contentReview": {
+      "status": "passed",
+      "requestId": "ae-promo-v25-review-20261224-1456",
+      "note": "Visual, technical and Chromium playback review recorded; audio measured, not heard."
+    }
+  }
+}
