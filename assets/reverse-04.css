@@ -82,6 +82,12 @@
 .reverse-04 .creative-card .reference-visual { flex:1; min-height:360px; aspect-ratio:auto; }
 .reverse-04 .creative-card .reference-copy { flex:none; }
 .reverse-04 .creative-card:nth-child(2) .reference-visual, .reverse-04 .creative-card:nth-child(3) .reference-visual { flex:none; height:220px; min-height:0; }
+.reverse-04 .creative-card.is-featured { border-color:var(--amber); }
+.reverse-04 .feature-button { margin-top:.85rem; cursor:pointer; }
+.reverse-04 .feature-button[hidden] { display:none; }
+html[data-ed="note"] .reverse-04 .feature-button[aria-pressed="true"] { background:var(--amber); color:var(--onamber); border-color:var(--amber); }
+html[data-ed="note"] .reverse-04 .feature-button[aria-pressed="true"]:hover { background:var(--paper); color:var(--ink); border-color:var(--ink); }
+.reverse-04 .feature-button:focus-visible { outline:2px solid var(--amber); outline-offset:3px; }
 
 /* LinkedIn: a different 5/7 matrix with a tall placeholder and wide post strips. */
 .reverse-04 .social-card .social-media { flex:1; min-height:300px; aspect-ratio:auto; }
