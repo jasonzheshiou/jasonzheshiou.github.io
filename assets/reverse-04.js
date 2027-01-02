@@ -54,14 +54,14 @@
   });
 })();
 
-/* LinkedIn: four proportional columns reduce embed height without changing the source order. */
+/* LinkedIn: two proportional columns preserve source order without row-height gaps. */
 (() => {
   'use strict';
   const grid = document.querySelector('.reverse-04 .linkedin-grid');
   if (!grid || grid.classList.contains('linkedin-masonry')) return;
   const cards = Array.from(grid.children).filter((child) => child.classList.contains('linkedin-card'));
   if (cards.length < 2) return;
-  const columnCount = 4;
+  const columnCount = 2;
   const columns = Array.from({ length: columnCount }, (_, index) => {
     const column = document.createElement('div');
     column.className = 'linkedin-column';
