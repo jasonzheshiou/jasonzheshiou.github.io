@@ -1,6 +1,6 @@
 <!-- ============================================================
      Inline sprite for jasonzheshiou-site.pages.dev — hand-authored, no build step.
-     This file is the single source of truth: profile_site/assets/sprite.html is
+     This file is the single source of truth: profile_site/assets/sprite.svg is
      injected verbatim after <main id="main"> on every page (see
      workspace check_icons.js). 48x48 grid, stroke=currentColor, accent classes
      .a (cyan) .b (amber) .c (violet) .f (filled dot) resolved in site.css.

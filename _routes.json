@@ -28,7 +28,15 @@
     "/404.html",
     "/src/layouts/console",
     "/src/layouts/console/",
-    "/src/layouts/console.html"
+    "/src/layouts/console.html",
+    "/assets/sprite",
+    "/assets/sprite/",
+    "/assets/sprite.html",
+    "/assets/sprite.html/",
+    "/assets/pixel-sprite",
+    "/assets/pixel-sprite/",
+    "/assets/pixel-sprite.html",
+    "/assets/pixel-sprite.html/"
   ],
   "exclude": []
 }

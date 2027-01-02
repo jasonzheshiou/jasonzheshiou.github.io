@@ -399,7 +399,7 @@ document.documentElement.dataset.pixel="1";</script>
 
   function ensureSheet(done) {
     if (document.getElementById("p-seed")) { done(true); return; }
-    fetch("/assets/pixel-sprite.html")
+    fetch("/assets/pixel-sprite.svg")
       .then(function (r) { return r.ok ? r.text() : Promise.reject(new Error("no sheet")); })
       .then(function (txt) {
         var svg = new DOMParser().parseFromString(txt, "text/html").querySelector("svg");

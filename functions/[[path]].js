@@ -14,6 +14,10 @@ const RETIRED_PATHS = new Set([
   "/404.html",
   "/src/layouts/console",
   "/src/layouts/console.html",
+  "/assets/sprite",
+  "/assets/sprite.html",
+  "/assets/pixel-sprite",
+  "/assets/pixel-sprite.html",
 ]);
 
 function isRetired(pathname) {

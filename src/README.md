@@ -32,8 +32,12 @@ data-dense tabs use.
 
 ## Retired URL routing
 
-`functions/[[path]].js` and `_routes.json` return 404 only for the Round 23 retired path forms.
+`functions/[[path]].js` and `_routes.json` return 404 only for the retired path forms listed there.
 The original `404.html` is retained in the deployment as Cloudflare's internal not-found fallback
 so unknown URLs do not fall back to the homepage. Its own public `/404.html` and `/404` routes are
 blocked by the Function. Do not remove it without replacing that fallback. Guide media remains
 deployed for the unchanged Tektite app.
+
+Round 24 shared sprite sources are deployed as `assets/sprite.svg` and
+`assets/pixel-sprite.svg`. The original HTML files are in the local backup, and
+their public URLs are included in the same retired-route rules.
