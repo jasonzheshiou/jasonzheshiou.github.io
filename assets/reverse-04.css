@@ -31,7 +31,8 @@
 .reverse-04 .linkedin-masonry .linkedin-column { display:flex; flex:1 1 0; flex-direction:column; gap:1rem; min-width:0; }
 .reverse-04 .linkedin-masonry .linkedin-card { width:100%; flex:none; }
 .reverse-04 .linkedin-card { min-width:0; overflow:hidden; border:1px solid var(--hair2); background:var(--panel); }
-.reverse-04 .linkedin-embed { display:block; width:100%; height:auto; border:0; background:var(--panel2); }
+/* Cap the reserved height on wide embeds; longer LinkedIn documents scroll inside. */
+.reverse-04 .linkedin-embed { display:block; width:100%; height:auto; max-height:700px; border:0; background:var(--panel2); }
 .reverse-04 .project-card:nth-child(1) { grid-column:span 7; }
 .reverse-04 .project-card:nth-child(2) { grid-column:span 5; }
 .reverse-04 .project-card:nth-child(3), .reverse-04 .project-card:nth-child(4), .reverse-04 .project-card:nth-child(5) { grid-column:span 4; }
