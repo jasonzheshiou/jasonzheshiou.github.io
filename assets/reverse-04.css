@@ -1,5 +1,12 @@
 /* Reference-layout exploration. The palette and type stay with the site's reading edition. */
 .reverse-04 .band > .shell { animation:none !important; opacity:1 !important; transform:none !important; }
+@media (min-width:1001px) {
+  html[data-ed="note"] .reverse-04 .shell {
+    max-width:90rem;
+    padding-left:clamp(1.1rem,3vw,2rem);
+    padding-right:clamp(1.1rem,3vw,2rem);
+  }
+}
 .reverse-04 .reference-band { padding:clamp(3rem,6vw,5.5rem) 0; }
 .reverse-04 .reference-band .band-head { align-items:end; margin-bottom:1.6rem; }
 .reverse-04 .reference-band .band-head .kicker { margin-bottom:.65rem; }
