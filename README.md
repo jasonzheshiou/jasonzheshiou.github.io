@@ -94,7 +94,7 @@ A model that is allowed to do anything cannot be governed. This workbench is bui
 deterministic core: the statistics never need a model, the model speaks only when a person presses it,
 and every answer carries where it came from.
 
-[actuarial-ai-experience-study](https://github.com/jasonzheshiou/actuarial-ai-experience-study) · [the design, as seven layers](https://jasonzheshiou.com/continuum)
+[actuarial-ai-experience-study](https://github.com/jasonzheshiou/actuarial-ai-experience-study) · [the modular stack](https://jasonzheshiou.com/stack)
 
 ---
 

@@ -5,8 +5,8 @@
  * is a phone's width. On a phone the switch does the opposite and asks for a desktop viewport,
  * which is what a browser's own "request desktop site" does. The choice is remembered.
  * The states can also be asked for directly:
- *      /about.html?as=phone        opens the page already framed as a phone
- *      /about.html?view=phone      is the framed page itself, and carries no switch
+ *      /stack?as=phone             opens the page already framed as a phone
+ *      /stack?view=phone           is the framed page itself, and carries no switch
  */
 (() => {
   const q = new URLSearchParams(location.search);

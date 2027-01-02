@@ -12,7 +12,7 @@ What lives here now:
 Both are read by the generators, which live one level up in the working copy at `tools/`:
 
     python3 tools/build_posts.py      posts/*.md -> /posts/*.html; Writing/feed/sitemap are maintained separately
-    python3 tools/build_archives.py   the published pages -> /archive/console · line · pixel
+    python3 tools/build_archives.py   active published pages -> /archive/console · line · pixel; frozen copies are retained
 
 `build_posts.py` no longer copies the chrome out of a published page. It fills this template:
 
@@ -26,5 +26,5 @@ Adding a page is: one nav entry in `nav.json`, one source file, one rebuild. The
 post builder no longer writes `writing.html`, `feed.xml`, or `sitemap.xml`.
 
 `index.html` is deliberately **not** generated: it is the reading edition, written by hand with
-`assets/note.css`. The console layout is for the console edition, which is what posts, the
-research pages and the data-dense tabs use.
+`assets/note.css`. The console layout is for the console edition, which is what posts and the
+data-dense tabs use.

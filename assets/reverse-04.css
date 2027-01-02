@@ -36,7 +36,6 @@
 .reverse-04 .project-card:nth-child(2) { grid-column:span 5; }
 .reverse-04 .project-card:nth-child(3), .reverse-04 .project-card:nth-child(4), .reverse-04 .project-card:nth-child(5) { grid-column:span 4; }
 .reverse-04 .project-card:nth-child(6), .reverse-04 .project-card:nth-child(7) { grid-column:span 6; }
-.reverse-04 .project-card:nth-child(8) { grid-column:span 12; display:grid; grid-template-columns:1.15fr 1fr; }
 .reverse-04 .reference-card { display:flex; flex-direction:column; min-width:0; overflow:hidden; border:1px solid var(--hair2); background:var(--panel); color:var(--prose); text-decoration:none; transition:border-color .18s ease, background .18s ease; }
 .reverse-04 a.reference-card:hover, .reverse-04 .governance-card:hover { border-color:var(--amber); }
 .reverse-04 .reference-visual { position:relative; display:block; width:100%; aspect-ratio:16/9; overflow:hidden; border-bottom:1px solid var(--hair); background:var(--paper); }
@@ -74,12 +73,9 @@
 .reverse-04 .governance-card:nth-child(2) .reference-copy, .reverse-04 .governance-card:nth-child(3) .reference-copy { padding:1rem; }
 
 /* Projects: a bento matrix with varied widths and media proportions. */
-.reverse-04 .project-card:nth-child(2) .reference-visual, .reverse-04 .project-card:nth-child(3) .reference-visual, .reverse-04 .project-card:nth-child(8) .reference-visual { aspect-ratio:4/3; }
+.reverse-04 .project-card:nth-child(2) .reference-visual, .reverse-04 .project-card:nth-child(3) .reference-visual { aspect-ratio:4/3; }
 .reverse-04 .project-card:nth-child(4) .reference-visual { aspect-ratio:1/1; }
 .reverse-04 .project-card:nth-child(5) .reference-visual { aspect-ratio:16/10; }
-.reverse-04 .project-card:nth-child(8) .reference-visual { height:100%; min-height:360px; aspect-ratio:auto; border-right:1px solid var(--hair); border-bottom:0; background:var(--panel2); }
-.reverse-04 .project-card:nth-child(8) .reference-visual svg { object-fit:contain; }
-.reverse-04 .project-card:nth-child(8) .reference-copy { justify-content:center; }
 
 /* Creative: one tall film beside two stacked films, rather than three equal columns. */
 .reverse-04 .creative-card .reference-visual { flex:1; min-height:360px; aspect-ratio:auto; }
